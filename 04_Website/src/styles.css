@@ -58,3 +58,15 @@ html{scroll-padding-top:84px}body{overflow-x:hidden}button,a,input,select,summar
 .answer-notes .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden}
 
 .answer-comparison p:first-child{font-size:18px;font-weight:500}
+/* Completed mock review answer states */
+.result-review-options{display:grid;gap:8px;margin:14px 0 16px}
+.result-review-option{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:start;column-gap:9px;min-width:0;padding:12px 14px;border:1px solid #dededb;background:#fff;color:#333;font-size:17px;line-height:1.5;overflow-wrap:anywhere}
+.result-review-option .option-letter{grid-column:1}
+.result-review-option .option-text{grid-column:2;min-width:0;overflow-wrap:anywhere}
+.result-review-marker{grid-column:3;align-self:start;font:600 10px/1.4 var(--mono);letter-spacing:.02em;color:#666;white-space:normal;text-align:right}
+.result-review-option.review-option-correct{border-left:3px solid #526451;background:#f1f3ef}
+.result-review-option.review-option-correct .result-review-marker{color:#3e5b42}
+.result-review-option.review-option-selected-wrong{border-left:3px solid #a13d36;background:#f8eeee}
+.result-review-option.review-option-selected-wrong .result-review-marker{color:#8b302a}
+.result-question.result-unanswered{border-left:2px solid #777;padding-left:14px}
+@media (max-width:680px){.result-review-option{grid-template-columns:30px minmax(0,1fr);padding:12px}.result-review-marker{grid-column:2;text-align:left;margin-top:3px}}

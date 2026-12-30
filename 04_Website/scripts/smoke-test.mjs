@@ -1,4 +1,4 @@
-import { spawn } from 'node:child_process';
+﻿import { spawn } from 'node:child_process';
 import path from 'node:path';
 import process from 'node:process';
 import assert from 'node:assert/strict';
@@ -28,7 +28,7 @@ async function assertOptionReadability(locator, label) {
     return { fontSize: parseFloat(computed.fontSize), fontWeight: parseInt(computed.fontWeight, 10), paddingTop: parseFloat(computed.paddingTop), paddingBottom: parseFloat(computed.paddingBottom) };
   });
   assert.ok(style.fontSize >= 16, `${label} text should be at least 16px (got ${style.fontSize}px)`);
-  assert.ok(style.fontWeight >= 400 && style.fontWeight <= 500, `${label} text weight should be 400�500 (got ${style.fontWeight})`);
+  assert.ok(style.fontWeight >= 400 && style.fontWeight <= 500, `${label} text weight should be 400–500 (got ${style.fontWeight})`);
   assert.ok(style.paddingTop >= 14 && style.paddingBottom >= 14, `${label} vertical padding should be at least 14px`);
 }
 async function waitForServer() {
@@ -69,18 +69,40 @@ try {
   assert.match(await page.locator('.exam-meta-bar').innerText(), /1 answered/);
   await page.getByRole('button', { name: /Mark for review/ }).click();
   await page.getByRole('button', { name: 'Next' }).click();
+  const secondExamId = await page.locator('.exam-progress-line .mono-tag').innerText();
+  const secondExamQuestion = questionData.find((question) => question.id === secondExamId);
+  assert.ok(secondExamQuestion && secondExamQuestion.correctIndex !== null, 'second mock question should have a validated key');
+  const wrongOptionIndex = (secondExamQuestion.correctIndex + 1) % secondExamQuestion.options.length;
+  await page.locator('.exam-option').nth(wrongOptionIndex).click();
   await page.reload();
   await page.getByRole('heading', { name: 'Question navigator' }).waitFor();
-  assert.equal(await page.locator('.navigator-number.answered').count(), 1, 'exam response should survive refresh');
+  assert.equal(await page.locator('.navigator-number.answered').count(), 2, 'exam responses should survive refresh');
   assert.equal(await page.locator('.navigator-number.review').count(), 1, 'review marker should survive refresh');
   page.once('dialog', (dialog) => dialog.accept());
   await page.getByRole('button', { name: 'Submit examination' }).first().click();
   await page.getByRole('heading', { name: 'Examination result' }).waitFor();
+  await page.reload();
+  await page.getByRole('heading', { name: 'Examination result' }).waitFor();
   assert.equal(await page.locator('.result-question').count(), 100, 'submitted test should review all questions');
   assert.equal(await page.locator('.result-score-line strong').innerText(), '1', 'one known-correct answer should score exactly one mark');
   const resultCounts = await page.locator('.result-counts strong').allInnerTexts();
-  assert.deepEqual(resultCounts, ['1', '0', '99'], 'correct, incorrect, and unanswered totals should reconcile');
+  assert.deepEqual(resultCounts, ['1', '1', '98'], 'correct, incorrect, and unanswered totals should reconcile');
 
+  assert.equal(await page.locator('.result-review-option').count(), 400, 'review should display all four source options for every mock question');
+  assert.equal(await page.locator('.result-question').nth(0).locator('.result-review-option.review-option-correct').count(), 1, 'correct response should highlight the source answer');
+  assert.equal(await page.locator('.result-question').nth(1).locator('.review-option-selected-wrong').count(), 1, 'incorrect response should highlight the selected source option');
+  assert.equal(await page.locator('.result-question').nth(1).locator('.review-option-correct').count(), 1, 'incorrect response should also highlight the correct source option');
+  assert.match(await page.locator('.result-question').nth(2).innerText(), /Not Answered/);
+  assert.equal(await page.locator('.result-question').nth(2).locator('.review-option-correct').count(), 1, 'unanswered question should highlight the correct source option');
+  await page.getByRole('button', { name: 'Incorrect', exact: true }).click();
+  assert.equal(await page.locator('.result-question').count(), 1, 'incorrect filter should show one incorrect response');
+  await page.getByRole('button', { name: 'Unanswered', exact: true }).click();
+  assert.equal(await page.locator('.result-question').count(), 98, 'unanswered filter should show unanswered questions');
+  await page.getByRole('button', { name: 'Correct', exact: true }).click();
+  assert.equal(await page.locator('.result-question').count(), 1, 'correct filter should show one correct response');
+  await page.getByRole('button', { name: 'Marked', exact: true }).click();
+  assert.equal(await page.locator('.result-question').count(), 1, 'marked filter should use saved mock review marks');
+  await page.getByRole('button', { name: 'All', exact: true }).click();
   await page.goto('http://127.0.0.1:4179/questions?q=GNSS');
   await page.getByRole('heading', { name: 'Question bank' }).waitFor();
   assert.match(await page.locator('.results-toolbar').innerText(), /matching records/);
@@ -177,3 +199,4 @@ try {
   if (browser) await browser.close();
   server.kill();
 }
+

@@ -12,7 +12,7 @@ export function ResultsPage({ data }: { data: AppData }) {
   const { attemptId = '' } = useParams();
   const { attempts, setPracticeQueue } = useUserState();
   const navigate = useNavigate();
-  const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unanswered'>('all');
+  const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unanswered' | 'correct' | 'marked'>('all');
   const attempt = attempts.find((item) => item.id === attemptId);
   const mock = attempt ? data.mocks.find((item) => item.id === attempt.mockId) : undefined;
   const questions = useMemo(() => (mock?.questionIds ?? []).map((id) => data.questions.find((item) => item.id === id)).filter((item) => item !== undefined), [data.questions, mock]);
@@ -22,8 +22,12 @@ export function ResultsPage({ data }: { data: AppData }) {
   const review = questions.filter((question) => {
     const selected = attempt.answers[question.id];
     const incorrect = selected !== undefined && selected !== question.correctIndex;
+    const correct = selected !== undefined && selected === question.correctIndex;
+    const marked = attempt.reviewIds.includes(question.id);
     if (reviewFilter === 'incorrect') return incorrect;
     if (reviewFilter === 'unanswered') return selected === undefined;
+    if (reviewFilter === 'correct') return correct;
+    if (reviewFilter === 'marked') return marked;
     return true;
   });
   const retryIncorrect = () => {
@@ -37,14 +41,37 @@ export function ResultsPage({ data }: { data: AppData }) {
     <section className="section-block"><div className="section-heading"><div><p className="eyebrow">Performance</p><h2>Chapter-wise</h2></div></div><div className="performance-table-wrap"><table className="data-table"><thead><tr><th>Chapter</th><th>Correct</th><th>Questions</th><th>Accuracy</th></tr></thead><tbody>{result.chapterStats.map((row) => <tr key={row.chapterNumber}><td><span className="mono-tag">{String(row.chapterNumber).padStart(2, '0')}</span> {row.chapterTitle}</td><td>{row.correct}</td><td>{row.total}</td><td><span className="accuracy-track"><i style={{ width: `${row.accuracy}%` }} /></span>{row.accuracy}%</td></tr>)}</tbody></table></div></section>
     <section className="section-block"><div className="section-heading"><div><p className="eyebrow">Coverage</p><h2>Subtopic performance</h2></div></div><div className="performance-table-wrap"><table className="data-table"><thead><tr><th>Subtopic</th><th>Correct</th><th>Questions</th><th>Accuracy</th></tr></thead><tbody>{result.subtopicStats.map((row) => <tr key={row.subtopicNumber}><td><span className="mono-tag">{row.subtopicNumber}</span> {row.subtopicTitle}</td><td>{row.correct}</td><td>{row.total}</td><td>{row.accuracy}%</td></tr>)}</tbody></table></div></section>
     {result.difficultyStats.length > 0 && <section className="section-block"><div className="section-heading"><div><p className="eyebrow">Question level</p><h2>Difficulty-wise</h2></div></div><div className="inline-stat-list">{result.difficultyStats.map((row) => <div key={row.difficulty}><strong>{row.difficulty}</strong><span>{row.correct}/{row.total} correct · {row.accuracy}%</span></div>)}</div></section>}
-    <section className="section-block result-review-section"><div className="section-heading"><div><p className="eyebrow">Review answers</p><h2>Question-by-question</h2></div><div className="segmented-control" role="group" aria-label="Filter review questions"><button type="button" className={reviewFilter === 'all' ? 'active' : ''} onClick={() => setReviewFilter('all')}>All</button><button type="button" className={reviewFilter === 'incorrect' ? 'active' : ''} onClick={() => setReviewFilter('incorrect')}>Incorrect</button><button type="button" className={reviewFilter === 'unanswered' ? 'active' : ''} onClick={() => setReviewFilter('unanswered')}>Unanswered</button></div></div>
+    <section className="section-block result-review-section">
+      <div className="section-heading">
+        <div><p className="eyebrow">Review answers</p><h2>Question-by-question</h2></div>
+        <div className="segmented-control" role="group" aria-label="Filter review questions">
+          {(['all', 'incorrect', 'unanswered', 'correct', 'marked'] as const).map((filter) => <button key={filter} type="button" className={reviewFilter === filter ? 'active' : ''} onClick={() => setReviewFilter(filter)}>{filter === 'all' ? 'All' : filter === 'incorrect' ? 'Incorrect' : filter === 'unanswered' ? 'Unanswered' : filter === 'correct' ? 'Correct' : 'Marked'}</button>)}
+        </div>
+      </div>
       <div className="result-question-list">{review.map((question) => {
-        const selected = attempt.answers[question.id]; const correct = selected === question.correctIndex;
-        return <article className={`result-question ${correct ? 'result-correct' : 'result-wrong'}`} key={question.id}>
-          <div className="result-question-label"><span className="mono-tag">{question.id}</span><span>{question.officialCode}</span><span>{selected === undefined ? 'Unanswered' : correct ? 'Correct' : 'Incorrect'}</span></div>
+        const selected = attempt.answers[question.id];
+        const correct = selected !== undefined && selected === question.correctIndex;
+        const selectedText = selected === undefined ? undefined : question.options[selected];
+        const correctText = question.correctIndex === null ? undefined : question.options[question.correctIndex];
+        const outcomeClass = selected === undefined ? 'result-unanswered' : correct ? 'result-correct' : 'result-wrong';
+        return <article className={`result-question ${outcomeClass}`} key={question.id}>
+          <div className="result-question-label"><span className="mono-tag">{question.id}</span><span>{question.officialCode}</span><span>{question.chapterNumber ? `Chapter ${question.chapterNumber}: ${question.chapterTitle}` : 'Chapter unclassified'}</span><span>{selected === undefined ? 'Not Answered' : correct ? 'Correct' : 'Incorrect'}</span>{attempt.reviewIds.includes(question.id) && <span>Marked</span>}</div>
           <h3><MathText text={question.question}/></h3>
-          <div className="answer-comparison"><p><strong>Your answer:</strong> {selected === undefined ? 'No response' : `${String.fromCharCode(65 + selected)}. ${question.options[selected]}`}</p><p><strong>Correct answer:</strong> {question.correctIndex === null ? 'Not available — source key flagged' : `${String.fromCharCode(65 + question.correctIndex)}. ${question.correctAnswer ?? question.options[question.correctIndex]}`}</p></div>
-          <QuestionReview question={question} answerVisible={false} />
+          <div className="result-review-options" role="list" aria-label="Answer options">
+            {question.options.map((option, optionIndex) => {
+              const isSelected = selected === optionIndex;
+              const isCorrectOption = question.correctIndex === optionIndex;
+              const optionClass = isCorrectOption ? 'review-option-correct' : isSelected ? 'review-option-selected-wrong' : '';
+              const marker = isSelected && isCorrectOption ? 'Selected and correct' : isCorrectOption ? 'Correct answer' : isSelected ? 'Your answer' : '';
+              return <div className={`result-review-option ${optionClass}`} role="listitem" key={`${question.id}-review-${optionIndex}`}>
+                <span className="option-letter">{String.fromCharCode(65 + optionIndex)}.</span>
+                <span className="option-text"><MathText text={option}/></span>
+                {marker && <span className="result-review-marker">{marker}</span>}
+              </div>;
+            })}
+          </div>
+          <div className="answer-comparison"><p><strong>Your answer:</strong> {selected === undefined ? 'Not Answered' : selectedText === undefined ? 'Saved response unavailable' : <><span className="option-letter">{String.fromCharCode(65 + selected)}.</span> <MathText text={selectedText}/></>}</p><p><strong>Correct answer:</strong> {correctText === undefined || question.correctIndex === null ? 'Not available' : <><span className="option-letter">{String.fromCharCode(65 + question.correctIndex)}.</span> <MathText text={correctText}/></>}</p></div>
+          <QuestionReview question={question} answerVisible={false}/>
         </article>;
       })}</div>
     </section>
