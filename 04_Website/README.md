@@ -71,10 +71,12 @@ If saved JSON is malformed or from an unsupported version, the app opens with an
 
 ## Technical learning library
 
-Learning routes: `/learn` (global local search), `/knowledge` (10 chapters / 60 syllabus subtopics), `/formulas`, and `/glossary`. Search indexes local syllabus, question and revision data with exact/token matching, curated aliases and abbreviation expansion, and edit-distance typo tolerance. Search is lexical and rule based; it does not use embedding-based semantic retrieval or a remote API. `/` focuses the search field when the learning search page is open.
+Learning routes: `/learn` (global local search), `/knowledge` (10 chapters / 60 syllabus subtopics), `/formulas`. Search indexes local syllabus, question and revision data with exact/token matching, curated aliases and abbreviation expansion, and edit-distance typo tolerance. Search is lexical and rule based; it does not use embedding-based semantic retrieval or a remote API. `/` focuses the search field when the learning search page is open.
 
 Formula records are stored in `public/data/formulas.json` and validated against stable IDs and official chapter/subtopic relationships at load time. KaTeX renders all indexed expressions. Formula search supports chapter, topic, symbols/keywords and title; records include units, assumptions, worked examples, cautions and source links. Formula records are an initial curated set, not an exhaustive inventory: 55 records map to 38 of 60 syllabus subtopics, with 22 subtopics still marked for applicability/completeness review. See `../03_Processing_Reports/FORMULA_COVERAGE_AUDIT.md`.
 
 ## Mathematical and explanation display
 
 The website uses the locally installed KaTeX package for authored display equations and delimited inline mathematics. The parallax question `SRC01700` has an independently recalculated answer and a single aligned calculation. Inherited formula text not yet verified is listed in the workbook `Formula_Review_Queue` and omitted from student explanations. See `CONTENT_PRESENTATION_AUDIT.md` for verification scope and the NPTEL reference used for the stereo-parallax relationship.
+
+The glossary page and its local term collection have been removed. Search now indexes syllabus topics, questions, revision notes and formulas.

@@ -44,7 +44,6 @@ function DataGate() {
         <Route path="/learn" element={<LearningLibraryPage data={data} mode="search" />} />
         <Route path="/knowledge" element={<LearningLibraryPage data={data} mode="knowledge" />} />
         <Route path="/formulas" element={<LearningLibraryPage data={data} mode="formulas" />} />
-        <Route path="/glossary" element={<LearningLibraryPage data={data} mode="glossary" />} />
         <Route path="*" element={<EmptyState title="Page not found"><Link to="/">Return to the study home</Link></EmptyState>} />
       </Routes>
     </main>

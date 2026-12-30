@@ -15,3 +15,8 @@ Generated for the local React study site. Content is drawn from the supplied ext
 The library is a useful connected starting point, not a complete expert-authored lesson for every subtopic. Formula examples are limited to the listed entries. Search matches question text, official topic titles/descriptions, formulas and revision notes; semantic relatedness is only represented by explicit curated aliases. Validate formula applicability, sign conventions and source edition against the governing course references before high-stakes use.
 
 The existing Playwright smoke flow passes, including no-horizontal-overflow checks for main routes at 360, 390, 430, 768, 1024, 1366 and 1440 px. The production build and TypeScript check pass.
+
+
+## Current interface note (2026-12-30)
+
+The earlier initial-library counts above are historical. The technical glossary route, content, navigation entry and glossary search indexing were removed at the user?s request. The generated figure route was also removed under the no-figures direction.

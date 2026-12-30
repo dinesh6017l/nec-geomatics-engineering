@@ -8,7 +8,6 @@ const links = [
   { to: '/questions', label: 'Question bank' },
   { to: '/knowledge', label: 'Knowledge' },
   { to: '/formulas', label: 'Formulas' },
-  { to: '/glossary', label: 'Glossary' },
   { to: '/syllabus', label: 'Syllabus' },
   { to: '/revision', label: 'Revision' },
   { to: '/progress', label: 'Progress' },

@@ -98,7 +98,7 @@ try {
       await page.locator('body').waitFor();
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth), false, `${route} has horizontal overflow at ${width}px`);
     }
-    if ([390, 768, 1440].includes(width)) for (const route of ['/learn', '/knowledge', '/formulas', '/glossary']) {
+    if ([390, 768, 1440].includes(width)) for (const route of ['/learn', '/knowledge', '/formulas']) {
       await page.goto(`http://127.0.0.1:4179${route}`, { waitUntil: 'domcontentloaded' });
       await page.locator('body').waitFor();
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth), false, `${route} has horizontal overflow at ${width}px`);
