@@ -36,7 +36,7 @@ export function QuestionCard({ question, compact = false, forceExplanation }: { 
       <ol className="option-list" type="A">
         {question.options.map((option, index) => {
           const correct = show && question.answerAvailable && index === question.correctIndex;
-          return <li key={`${question.id}-${index}`} className={correct ? 'correct-option' : ''}><span><MathText text={option} /></span></li>;
+          return <li key={`${question.id}-${index}`} className={correct ? 'correct-option' : ''}><span className="option-letter">{String.fromCharCode(65 + index)}.</span><span className="option-text"><MathText text={option} /></span></li>;
         })}
       </ol>
       {!forceExplanation && <button className="text-button reveal-button" type="button" onClick={() => setRevealed((value) => !value)}>

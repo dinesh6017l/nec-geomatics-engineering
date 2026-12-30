@@ -113,7 +113,7 @@ export function ExamPage({ data }: { data: AppData }) {
           <legend className="sr-only">Choose one answer</legend>
           {current.options.map((option, index) => <label key={`${current.id}-${index}`} className={`exam-option ${attempt.answers[current.id] === index ? 'exam-option-selected' : ''}`}>
             <input type="radio" name={`answer-${current.id}`} value={index} checked={attempt.answers[current.id] === index} onChange={() => setAnswer(index)} />
-            <span className="option-letter">{String.fromCharCode(65 + index)}</span><span><MathText text={option}/></span>
+            <span className="option-letter">{String.fromCharCode(65 + index)}.</span><span className="option-text"><MathText text={option}/></span>
           </label>)}
         </fieldset>
         <div className="exam-question-actions"><button type="button" className={`button button-outline ${attempt.reviewIds.includes(current.id) ? 'button-marked' : ''}`} onClick={toggleReview}><Flag size={15} />{attempt.reviewIds.includes(current.id) ? 'Remove review mark' : 'Mark for review'}</button>{attempt.answers[current.id] !== undefined && <button type="button" className="text-button" onClick={clearAnswer}>Clear response</button>}</div>
