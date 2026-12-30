@@ -1,0 +1,799 @@
+{
+  "source_pdf": "geomatics_engineering_licenses.pdf",
+  "page_count": 5,
+  "extracted_text": "1 \nNepal Engineering Council Registration Examination  \nGeomatics Engineering Syllabus (AGeE)  \n \nChapters 1 -6 focus on funda mentals and application aspects of Geomatics Engineering; chapters 7 -8 \nfocus on geospatial analysis and their applications; Chapter 9 puts emphasis on engineering survey; and \nthe last (10th) chapter is related to project planning, design and implementation. \n \n1. Fundamentals of Surveying         (AGeE01) \n1.1 Introduction to surveying: History; definitions; principles; classifications; applications; scale; linear \nand angular measurements; units; standardization and conversion.   (AGeE0101) \n1.2 Traditional methods of surveying: Chain and Tape (types and corrections); Plane Table; Compass; \nTheodolite; Tacheometry.        (AGeE0102) \n1.3 Horizontal control: Triangulation; Trilateration; Traversing (Principles, Methods, strength of figures, \nComputations, and Error Adjustments); applications.     (AGeE0103) \n1.4 Vertical control: Levelling and Types, Direct and Indirect Leveling (Spirit Levelling, Precise \nLevelling; Reciprocal Levelling and  Trigonometric Leveling) Errors and Corrections, temporary and \npermanent adjustment in Levelling.       (AGeE0104) \n1.5 Topographical surveying: Planning, Reconnaissance, Monumentation, Control Survey, Detailing; \nContouring, Mapping and Drafting.       (AGeE0105) \n1.6 Adjustment of observation: Introduction, Theory of measurements and errors, source of errors and \ntypes, Accuracy and Precision, Least Square Adjustments (principles; methods of observation equations, \ndifferences and correlates, linearization of nonlinear equations; intersection, resection, traverse, \ntriangulation and trilateration adjustments); Propagation of Errors; variance, Co–variance, Correlation and \nRegression.          (AGeE0106) \n \n2. Photogrammetry, Remote Sensing and Image Processing     (AGeE02) \n2.1 Fundamentals of  photogrammetry: Definition of Photogrammetry, principles,  types, history of \nphotogrammetry, scope and application of photogrammetry.    (AGeE0201) \n2.2 Aerial photogrammetry : Types of aerial photographs, Vertical scale of aerial photograph, \nPhotogrammetry process, Flight plan, orientation (Interior and exterior orientation, Inner, Relative  \nAbsolute Orientation ) Aerial triangulation, Block adjustment, Effect of relief and tilt displacement, \nRectification, Oblique photography, Photo mosaics and photo maps, Pre-pointing and post pointing, \nProperties of ideal GCP.         (AGeE0202) \n2.3 Binocular vision and digital photogrammetry: Human eye and its characteristics, Stereoscopic \nVision, Pseudoscopic Vision, Anaglyph Vision, Application of stereo vision and parallax in \nphotogrammetry, Digital Photogrammetry  Process, Imag e Matching; Area Based and Feature Based \nImage Matching.         (AGeE0203) \n2.4 Fundamentals of remote sensing: Introduction and brief history of Remote Sensing, types of sensor, \nResolution (Spatial, Spectral, Radiometric and Temporal) and platform, Electromagnetic Radiation  \nSpectrum, spectral reflectance curve, Interaction of EMR with Atmosphere and Earth Surface.  \n           (AGeE0204) \n2.5 Image processing and interpretation: Image Enhancement, Histogram, Filtering, Radiometric \ndistortion and corrections, Geometric distortion and correction, Image classifications (Unsupervised and \nSupervised), Accuracy assessment and Image interpretation process.   (AGeE0205) \n\n2 \n2.6 Terrain models generation and ortho products: Methods (UAV, LiDAR, Stereo Imageries, HRSI, \nBasics of Microwave Remote Sensing, SAR and InSAR ), Products (DTM, DEM, DSM ), 2D and 3D \nproducts.          (AGeE0206) \n \n3. Geodesy and Gravity Field         (AGeE03) \n3.1 Basic geodesy: Definitions; shape of earth; coordinates; geoid vs ellipsoid;  deflection of verticals; \nlaplace equation.         (AGeE0301) \n3.2 Mathematical and geometrical concept of geodesy: Basic ellipsoidal geometry; Coordinates \ncalculation on e llipsoidal surface; selection of  ellipsoid; Normal section; meridional and prime vertical \narc.           (AGeE0302) \n3.3 Datum, coordinate system and projections: Definition; Coordinate system (Reference Frame, \nsystem; terrestrial; celestial; orbital, ITRS/ITRF/ECEF, local and global spheroids); Transformation \n(Coordinate transformation, datum transformation; geocentric and geographic, local to global); Reflection \nand Rotation matrix.         (AGeE0303) \n3.4 Physical geodesy: Newton’s Laws; Gravity Force; Gravity Potential; Theoretical, Measured and \nNormal Gravity; Gravity Anomaly; Undulations and Heights; Level surfaces and plumb lines.  \n           (AGeE0304) \n3.5 Gravimetry and gravity field of earth: Laplace equation and spherical coordinates; Spherical \nHarmonics; Clairut's Formula; Gravimeters; Isostatics and Non-Isostatic Gravity Reduction. (AGeE0305) \n3.6 Field astronomy and time systems: Celestial sphere; Celestial systems;  spherical triangle; Napier \nrule; Sidereal Time and Universal Time; Local and Standard time; time conversion; Motions of heavenly \nbodies ( precession, nutation, polar motion, aberration, parallax and refraction);  Dependent and \nIndependent Coordinate System; Star Almanac.      (AGeE0306) \n \n4. Cadaster, Land use, and Land Management      (AGeE04) \n4.1 Introduction to cadastre: History, Principles, Components of Cadastre;  International practices; \nCadastral survey methods- Analog and Digital, Projection system and sheet numbering; Cadastral System \nof Nepal; Procedure and Update of Records.      (AGeE0401) \n4.2 Land administration: Definition; functions; Land Reform; Land Taxation; Land Market  \n(BGeE0402) \n4.3 Land tenure and land registration: Land laws; Tenure Security; Tenure S ystem; Land registration \nand their types; merits and demerits of land registration systems.    (AGeE0403) \n4.4 Land information system: Components; Stakeholde rs; Data; Procedure; Data maintenance and \nDissemination.          (AGeE0404) \n4.5 Land use and land valuation: Concepts of Land use and land use planning; Participation and \nImplementation in planning; Land Consolidation and Land Pooling; Land Governance; Land Conflicts \nand Resolutions; Basics of land valuation; Legal basis for land valuation; Land valuation in Nepal. \n           (AGeE0405) \n4.6 Land related Policies, Acts, Rules and Regulation: Land Act; National Land Use Policy; National \nLand Policy; Land Use Act and Regulations; Land (Survey and Measurement) Act, Rules. (AGeE0406) \n \n5. Global Navigation Satellite System (GNSS)       (AGeE05) \n5.1 Fundamentals and principles of GNSS: GNSS Observable (carrier phase, code pseudo ranges and \ndoppler frequency), antenna and receiver characteristics.     (AGeE0501) \n\n3 \n5.2 Mathematical models: Coordinate Reference System for GNSS; Point positioning ; Relative  \nPositioning; mathematical model for GNSS satellite orbit.    (AGeE0502) \n5.3 GNSS signals and processing: Fundamentals of GNSS signals, Linear Carrier Phase Combinations \n(Single Differencing, Double Differencing, Triple Differencing, Carrier Smoothing of the Code), System \nBiases and Error (Multipath, Timing and Orbital Biases, Troposphere, Ionosphere). (AGeE0503) \n5.4 Satellite geometry and DOP: Fundamentals of satellite geometry, Survey Planning and Dilution of \nPrecision (DOP), GNSS Survey Specifications and Quality Assurance.   (AGeE0504) \n5.5 Static and kinematic positioning:  Fundamentals of  Static and kinematic positioning , Static \nPositioning Performance and Applications, Rapid Static Performance and Applications, Kinematic \nPositioning Performance and Applications Pseudo-Kinematic (Pseudo-Static) Positioning, Semi (or Stop \nand Go) Kinematic Positioning,  Real-time Positioning and Continuously Operating Referenc e Stations \n(CORS)          (AGeE0505) \n5.6 Positioning by inertial navigation system (INS) : Fundamentals of INS, Mathematical Model, \nKalman Filtering.          (AGeE0506) \n \n6. Cartography and Geo-Visualization       (AGeE06) \n6.1 Fundamentals of cartography and visualization: Basic definitions and development, Classification \nof maps, Types of Maps, Map Scale, Enlargement and Reduction of Map, Uses of Map. (AGeE0601) \n6.2 Map projection and map sheet numbering: Introduction, Classification of Map Projection, Map \ndistortion and Scale F actor, Choice of Map Projection  (National & International Practices ), Map sheet \nnumbering (National & International Practices) , Map Sheet Numbering for Topographic Base Maps in \nNepal.           (AGeE0602) \n6.3 Cartographic  visualization: Principles and Objectives of map design; Map Symbols; Visual \nHierarchy; Measurement Scales; Graphic Visual V ariables and their association; Thematic map  \npresentation.          (AGeE0603) \n6.4 Generalization, typography and color theory: Generalization definition, types and guidelines;  \nTypographic grammar; General and Specific typographic guidelines, Toponymy, Color Theory, Color \nGuidelines, Color Models.        (AGeE0604) \n6.5 Digital cartography and web cartography:  Introduction to digital cartography, Raster and Vector \nData Model, Steps of Digital Method of Map Making, Conventional and Digital Cartography, Di gital \nLandscape Model (DLM) and Digital Cartographic Model (DCM), Classification; Client Server \narchitecture, OGC Standards, Dynamic maps and Dynamic Visual Variables.  (AGeE0605) \n6.6 Map element, and reproduction techniques: Data Classification Techniques ; Map layout \nprerequisites and elements; layout balance, Introduction to map reproduction, Contact Photography, \nConcept of thickening and thinning , Plate Making Process (positive, negative and digital plate making \nsystem), Map Printing (Flat Bed Printing, Rotary offset printing and digital printing). (AGeE0606) \n \n7. Spatial Data Management System and Spatial Data Infrastructure   (AGeE07) \n7.1 Fundamentals of SDBMS: Terminologies; components and functions; Database Access Language. \n           (AGeE0701) \n7.2 Spatial data infrastructure: principle and components; standards; metadata; data accessibility; data \ninteroperability.          (AGeE0702) \n7.3 Data model: Components; types (Relational, Network, Hierarchical, Entity Relationship, UML). \n           (AGeE0703) \n\n4 \n7.4 Structured query language: SQL Overview; RDBMS; Constraints and Keys; SQL Syntax; Data \nTypes.           (AGeE0704) \n7.5 Spatial database technology: OODBMS and ORDBMS; Spatial Data Types and Models; Operation \non spatial data; Spatial Joining an d indexing; Spatial  Data Mining; Spatial Query Language; OGIS \nStandards; Basics of  PostGIS and PostgreSQL; Spatial storage and access.  (AGeE0705) \n7.6 NSDI : Organizational structure; Policy; Metadata; Clearing house; Client server architecture and \napplication.          (AGeE0706) \n \n8. Geographic Information System        (AGeE08)  \n8.1 Fundamentals of GIS : Components; Historical development; Georeferencing, data formats; data \nquality, topology and spatial relationship.      (AGeE0801) \n8.2 Data source and spatial data model: Data Source, Metadata and Standards; Vector and Raster data \nmodel; Field based and Object based model; TIN and Grid.    (AGeE0802) \n8.3 Geometric transformation and geospatial analysis: Database Query; Overlay Analysis; Network \nAnalysis; Geospatial Measurement; Geovisualization, Data driven techniques, Styled Layer Descriptor \n(SLD).           (AGeE0803) \n8.4 Surface modeling: Surface Curvature; Surface Intersection; Hillshade; Viewshed; Watershed; Slope \nand Aspect, algorithm and their applications.      (AGeE0804) \n8.5 Spatial interpolation and application of DTM : Interpolation and Resampling Methods; Spatial \ndependence and Semivariogram; Ordinary and Universal Kriging; point based m oving average model; \nDSM; DEM; Breaklines.        (AGeE0805) \n8.6 Open GIS: Open - source GIS Software, GeoServer; Web Map Service (WMS); Web Feature Service \n(WFS), Web Coverage Service (WCS); Data Visualization and application.  (AGeE0806) \n \n9. Engineering Survey          (AGeE09) \n9.1. Introduction: Preliminary, feasibility, construction; objectives; scope; methodology; horizontal and \nvertical controls.         (AGeE0901) \n9.2 Hydrographic, hydropower and Irrigation survey : Introduction; objectives; scope; methodology; \ndepth measurement equipment and working principle, discharge measurement; river profile and cross -\nsection; Bridge survey; Gauge station, Project co mponents (Reservoir, Dam/weir, Intake, conveyance \nsystem, penstock, powerhouse, tailrace.       (AGeE0902) \n9.3 Underground surveying : Introduction; objectives; scope; methodology; underground survey \nequipment’s; terminologies; connecting surface and underground survey; tunnel survey; tunnel \nconvergence monitoring and instrumentation general introduct ion; Geophysical survey: Electrical \nResistivity Tomography survey general introduction.     (AGeE0903) \n9.4 Route surveying : Introduction; objectives; scope; methodology for surveying transmission line, \nsewer, pipeline, road, railway, cable car; curves (Types; elements; setting out of simple circular curve and \nvertical curves; transition curves and applications; super elevation).   (AGeE0904) \n9.5. Basic civil engineering : General Introduction to civil engineering structures (Building, Bridge s, \nDam, Weir, Tunnel, Road); Stakeout (Introduction and Survey Technique).  (AGeE0905) \n9.6. Quantity survey: C onstruction materials; Estimation, Area and volume calculation, methodology, \nmass haul diagram and properties).       (AGeE0906) \n  \n\n5 \n10. Project Planning, Design and Implementation      (AALL10) \n10.1 Engineering drawings and its concepts : Fundamentals of standard drawing sheets, dimensions, \nscale, line diagram, orthographic projection, isometric projection/view, pictorial views, and sec tional \ndrawing.          (AALL1001) \n10.2 Engineering Economics: understanding of project cash flow; discount rate, interest and time value \nof money; basic methodologies for engineering economics analysis (Discounted Payback Period, NPV, \nIRR & MARR); compar ison of alternatives, depreciation system and taxation system in Nepal.  \n(AALL1002) \n10.3 Project planning and scheduling: project classifications; project life cycle phases; project planning \nprocess; project scheduling (bar chart, CPM, PERT); resources leve lling and smoothing; \nmonitoring/evaluation/controlling.        (AALL1003) \n10.4 Project management: Information system; project risk analysis and management; project financing, \ntender and its process, and contract management.     (AALL1004) \n10.5 Engineering  professional practice : Environment and society; professional ethics; regulatory \nenvironment; contemporary issues/problems in engineering; occupational health and safety; \nroles/responsibilities of Nepal Engineers Association (NEA).    (AALL1005) \n10.6 Engineering Regulatory Body: Nepal Engineering Council (Acts & Regulations).  (AALL1006) \n ",
+  "chapters": [
+    [
+      "1",
+      "Fundamentals of Surveying",
+      "AGeE01",
+      [
+        "Introduction to surveying",
+        "Traditional methods of surveying",
+        "Horizontal control",
+        "Vertical control",
+        "Topographical surveying",
+        "Adjustment of observation"
+      ]
+    ],
+    [
+      "2",
+      "Photogrammetry, Remote Sensing and Image Processing",
+      "AGeE02",
+      [
+        "Fundamentals of photogrammetry",
+        "Aerial photogrammetry",
+        "Binocular vision and digital photogrammetry",
+        "Fundamentals of remote sensing",
+        "Image processing and interpretation",
+        "Terrain models generation and ortho products"
+      ]
+    ],
+    [
+      "3",
+      "Geodesy and Gravity Field",
+      "AGeE03",
+      [
+        "Basic geodesy",
+        "Mathematical and geometrical concept of geodesy",
+        "Datum, coordinate system and projections",
+        "Physical geodesy",
+        "Gravimetry and gravity field of earth",
+        "Field astronomy and time systems"
+      ]
+    ],
+    [
+      "4",
+      "Cadaster, Land use, and Land Management",
+      "AGeE04",
+      [
+        "Introduction to cadastre",
+        "Land administration",
+        "Land tenure and land registration",
+        "Land information system",
+        "Land use and land valuation",
+        "Land related Policies, Acts, Rules and Regulation"
+      ]
+    ],
+    [
+      "5",
+      "Global Navigation Satellite System (GNSS)",
+      "AGeE05",
+      [
+        "Fundamentals and principles of GNSS",
+        "Mathematical models",
+        "GNSS signals and processing",
+        "Satellite geometry and DOP",
+        "Static and kinematic positioning",
+        "Positioning by inertial navigation system (INS)"
+      ]
+    ],
+    [
+      "6",
+      "Cartography and Geo-Visualization",
+      "AGeE06",
+      [
+        "Fundamentals of cartography and visualization",
+        "Map projection and map sheet numbering",
+        "Cartographic visualization",
+        "Generalization, typography and color theory",
+        "Digital cartography and web cartography",
+        "Map element, and reproduction techniques"
+      ]
+    ],
+    [
+      "7",
+      "Spatial Data Management System and Spatial Data Infrastructure",
+      "AGeE07",
+      [
+        "Fundamentals of SDBMS",
+        "Spatial data infrastructure",
+        "Data model",
+        "Structured query language",
+        "Spatial database technology",
+        "NSDI"
+      ]
+    ],
+    [
+      "8",
+      "Geographic Information System",
+      "AGeE08",
+      [
+        "Fundamentals of GIS",
+        "Data source and spatial data model",
+        "Geometric transformation and geospatial analysis",
+        "Surface modeling",
+        "Spatial interpolation and application of DTM",
+        "Open GIS"
+      ]
+    ],
+    [
+      "9",
+      "Engineering Survey",
+      "AGeE09",
+      [
+        "Introduction",
+        "Hydrographic, hydropower and Irrigation survey",
+        "Underground surveying",
+        "Route surveying",
+        "Basic civil engineering",
+        "Quantity survey"
+      ]
+    ],
+    [
+      "10",
+      "Project Planning, Design and Implementation",
+      "AALL10",
+      [
+        "Engineering drawings and its concepts",
+        "Engineering Economics",
+        "Project planning and scheduling",
+        "Project management",
+        "Engineering professional practice",
+        "Engineering Regulatory Body"
+      ]
+    ]
+  ],
+  "subtopics": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "Fundamentals of Surveying",
+      "chapter_code": "AGeE01",
+      "subtopic_number": "1.1",
+      "subtopic_title": "Introduction to surveying",
+      "official_code": "AGeE0101",
+      "official_pdf_excerpt": "and angular measurements; units; standardization and conversion. (AGeE0101) 1.2 Traditional methods of surveying: Chain and Tape (types and corrections); Plane Table; Compass; Theodolite; Tacheometry.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 1,
+      "chapter_title": "Fundamentals of Surveying",
+      "chapter_code": "AGeE01",
+      "subtopic_number": "1.2",
+      "subtopic_title": "Traditional methods of surveying",
+      "official_code": "AGeE0102",
+      "official_pdf_excerpt": "Theodolite; Tacheometry. (AGeE0102) 1.3 Horizontal control: Triangulation; Trilateration; Traversing (Principles, Methods, strength of figures, Computations, and Error Adjustments); applications.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 1,
+      "chapter_title": "Fundamentals of Surveying",
+      "chapter_code": "AGeE01",
+      "subtopic_number": "1.3",
+      "subtopic_title": "Horizontal control",
+      "official_code": "AGeE0103",
+      "official_pdf_excerpt": "Computations, and Error Adjustments); applications. (AGeE0103) 1.4 Vertical control: Levelling and Types, Direct and Indirect Leveling (Spirit Levelling, Precise Levelling; Reciprocal Levelling and Trigonometric Leveling) Errors and Corrections, temporary and permanent adjustment in Levelling.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 1,
+      "chapter_title": "Fundamentals of Surveying",
+      "chapter_code": "AGeE01",
+      "subtopic_number": "1.4",
+      "subtopic_title": "Vertical control",
+      "official_code": "AGeE0104",
+      "official_pdf_excerpt": "permanent adjustment in Levelling. (AGeE0104) 1.5 Topographical surveying: Planning, Reconnaissance, Monumentation, Control Survey, Detailing; Contouring, Mapping and Drafting.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 1,
+      "chapter_title": "Fundamentals of Surveying",
+      "chapter_code": "AGeE01",
+      "subtopic_number": "1.5",
+      "subtopic_title": "Topographical surveying",
+      "official_code": "AGeE0105",
+      "official_pdf_excerpt": "Contouring, Mapping and Drafting. (AGeE0105) 1.6 Adjustment of observation: Introduction, Theory of measurements and errors, source of errors and types, Accuracy and Precision, Least Square Adjustments (principles; methods of observation equations, differences and correlates, linearization of nonlinear equations; intersection, resection, traverse, triangulation and trilateration adjustments); Propagation of Errors; variance, Co–variance, Correlation and Regression.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 1,
+      "chapter_title": "Fundamentals of Surveying",
+      "chapter_code": "AGeE01",
+      "subtopic_number": "1.6",
+      "subtopic_title": "Adjustment of observation",
+      "official_code": "AGeE0106",
+      "official_pdf_excerpt": "Regression. (AGeE0106) 2. Photogrammetry, Remote Sensing and Image Processing (AGeE02) 2.1 Fundamentals of photogrammetry: Definition of Photogrammetry, principles, types, history of photogrammetry, scope and application of photogrammetry.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Photogrammetry, Remote Sensing and Image Processing",
+      "chapter_code": "AGeE02",
+      "subtopic_number": "2.1",
+      "subtopic_title": "Fundamentals of photogrammetry",
+      "official_code": "AGeE0201",
+      "official_pdf_excerpt": "photogrammetry, scope and application of photogrammetry. (AGeE0201) 2.2 Aerial photogrammetry : Types of aerial photographs, Vertical scale of aerial photograph, Photogrammetry process, Flight plan, orientation (Interior and exterior orientation, Inner, Relative Absolute Orientation ) Aerial triangulation, Block adjustment, Effect of relief and tilt displacement, Rectification, Oblique photography, Photo mosaics and photo maps, Pre-pointing and post pointing, Properties of ideal GCP.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Photogrammetry, Remote Sensing and Image Processing",
+      "chapter_code": "AGeE02",
+      "subtopic_number": "2.2",
+      "subtopic_title": "Aerial photogrammetry",
+      "official_code": "AGeE0202",
+      "official_pdf_excerpt": "Properties of ideal GCP. (AGeE0202) 2.3 Binocular vision and digital photogrammetry: Human eye and its characteristics, Stereoscopic Vision, Pseudoscopic Vision, Anaglyph Vision, Application of stereo vision and parallax in photogrammetry, Digital Photogrammetry Process, Imag e Matching; Area Based and Feature Based Image Matching.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Photogrammetry, Remote Sensing and Image Processing",
+      "chapter_code": "AGeE02",
+      "subtopic_number": "2.3",
+      "subtopic_title": "Binocular vision and digital photogrammetry",
+      "official_code": "AGeE0203",
+      "official_pdf_excerpt": "Image Matching. (AGeE0203) 2.4 Fundamentals of remote sensing: Introduction and brief history of Remote Sensing, types of sensor, Resolution (Spatial, Spectral, Radiometric and Temporal) and platform, Electromagnetic Radiation Spectrum, spectral reflectance curve, Interaction of EMR with Atmosphere and Earth Surface.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Photogrammetry, Remote Sensing and Image Processing",
+      "chapter_code": "AGeE02",
+      "subtopic_number": "2.4",
+      "subtopic_title": "Fundamentals of remote sensing",
+      "official_code": "AGeE0204",
+      "official_pdf_excerpt": "(AGeE0204) 2.5 Image processing and interpretation: Image Enhancement, Histogram, Filtering, Radiometric distortion and corrections, Geometric distortion and correction, Image classifications (Unsupervised and Supervised), Accuracy assessment and Image interpretation process.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Photogrammetry, Remote Sensing and Image Processing",
+      "chapter_code": "AGeE02",
+      "subtopic_number": "2.5",
+      "subtopic_title": "Image processing and interpretation",
+      "official_code": "AGeE0205",
+      "official_pdf_excerpt": "Supervised), Accuracy assessment and Image interpretation process. (AGeE0205) 2 2.6 Terrain models generation and ortho products: Methods (UAV, LiDAR, Stereo Imageries, HRSI, Basics of Microwave Remote Sensing, SAR and InSAR ), Products (DTM, DEM, DSM ), 2D and 3D products.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Photogrammetry, Remote Sensing and Image Processing",
+      "chapter_code": "AGeE02",
+      "subtopic_number": "2.6",
+      "subtopic_title": "Terrain models generation and ortho products",
+      "official_code": "AGeE0206",
+      "official_pdf_excerpt": "products. (AGeE0206) 3. Geodesy and Gravity Field (AGeE03) 3.1 Basic geodesy: Definitions; shape of earth; coordinates; geoid vs ellipsoid; deflection of verticals; laplace equation.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Geodesy and Gravity Field",
+      "chapter_code": "AGeE03",
+      "subtopic_number": "3.1",
+      "subtopic_title": "Basic geodesy",
+      "official_code": "AGeE0301",
+      "official_pdf_excerpt": "laplace equation. (AGeE0301) 3.2 Mathematical and geometrical concept of geodesy: Basic ellipsoidal geometry; Coordinates calculation on e llipsoidal surface; selection of ellipsoid; Normal section; meridional and prime vertical arc.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Geodesy and Gravity Field",
+      "chapter_code": "AGeE03",
+      "subtopic_number": "3.2",
+      "subtopic_title": "Mathematical and geometrical concept of geodesy",
+      "official_code": "AGeE0302",
+      "official_pdf_excerpt": "arc. (AGeE0302) 3.3 Datum, coordinate system and projections: Definition; Coordinate system (Reference Frame, system; terrestrial; celestial; orbital, ITRS/ITRF/ECEF, local and global spheroids); Transformation (Coordinate transformation, datum transformation; geocentric and geographic, local to global); Reflection and Rotation matrix.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Geodesy and Gravity Field",
+      "chapter_code": "AGeE03",
+      "subtopic_number": "3.3",
+      "subtopic_title": "Datum, coordinate system and projections",
+      "official_code": "AGeE0303",
+      "official_pdf_excerpt": "and Rotation matrix. (AGeE0303) 3.4 Physical geodesy: Newton’s Laws; Gravity Force; Gravity Potential; Theoretical, Measured and Normal Gravity; Gravity Anomaly; Undulations and Heights; Level surfaces and plumb lines.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Geodesy and Gravity Field",
+      "chapter_code": "AGeE03",
+      "subtopic_number": "3.4",
+      "subtopic_title": "Physical geodesy",
+      "official_code": "AGeE0304",
+      "official_pdf_excerpt": "(AGeE0304) 3.5 Gravimetry and gravity field of earth: Laplace equation and spherical coordinates; Spherical Harmonics; Clairut's Formula; Gravimeters; Isostatics and Non-Isostatic Gravity Reduction.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Geodesy and Gravity Field",
+      "chapter_code": "AGeE03",
+      "subtopic_number": "3.5",
+      "subtopic_title": "Gravimetry and gravity field of earth",
+      "official_code": "AGeE0305",
+      "official_pdf_excerpt": "Harmonics; Clairut's Formula; Gravimeters; Isostatics and Non-Isostatic Gravity Reduction. (AGeE0305) 3.6 Field astronomy and time systems: Celestial sphere; Celestial systems; spherical triangle; Napier rule; Sidereal Time and Universal Time; Local and Standard time; time conversion; Motions of heavenly bodies ( precession, nutation, polar motion, aberration, parallax and refraction); Dependent and Independent Coordinate System; Star Almanac.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Geodesy and Gravity Field",
+      "chapter_code": "AGeE03",
+      "subtopic_number": "3.6",
+      "subtopic_title": "Field astronomy and time systems",
+      "official_code": "AGeE0306",
+      "official_pdf_excerpt": "Independent Coordinate System; Star Almanac. (AGeE0306) 4. Cadaster, Land use, and Land Management (AGeE04) 4.1 Introduction to cadastre: History, Principles, Components of Cadastre; International practices; Cadastral survey methods- Analog and Digital, Projection system and sheet numbering; Cadastral System of Nepal; Procedure and Update of Records.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Cadaster, Land use, and Land Management",
+      "chapter_code": "AGeE04",
+      "subtopic_number": "4.1",
+      "subtopic_title": "Introduction to cadastre",
+      "official_code": "AGeE0401",
+      "official_pdf_excerpt": "of Nepal; Procedure and Update of Records. (AGeE0401) 4.2 Land administration: Definition; functions; Land Reform; Land Taxation; Land Market",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Cadaster, Land use, and Land Management",
+      "chapter_code": "AGeE04",
+      "subtopic_number": "4.2",
+      "subtopic_title": "Land administration",
+      "official_code": "BGeE0402",
+      "official_pdf_excerpt": "4.2 Land administration: Definition; functions; Land Reform; Land Taxation; Land Market (BGeE0402) 4.3 Land tenure and land registration: Land laws; Tenure Security; Tenure S ystem; Land registration and their types; merits and demerits of land registration systems.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Cadaster, Land use, and Land Management",
+      "chapter_code": "AGeE04",
+      "subtopic_number": "4.3",
+      "subtopic_title": "Land tenure and land registration",
+      "official_code": "AGeE0403",
+      "official_pdf_excerpt": "and their types; merits and demerits of land registration systems. (AGeE0403) 4.4 Land information system: Components; Stakeholde rs; Data; Procedure; Data maintenance and Dissemination.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Cadaster, Land use, and Land Management",
+      "chapter_code": "AGeE04",
+      "subtopic_number": "4.4",
+      "subtopic_title": "Land information system",
+      "official_code": "AGeE0404",
+      "official_pdf_excerpt": "Dissemination. (AGeE0404) 4.5 Land use and land valuation: Concepts of Land use and land use planning; Participation and Implementation in planning; Land Consolidation and Land Pooling; Land Governance; Land Conflicts and Resolutions; Basics of land valuation; Legal basis for land valuation; Land valuation in Nepal.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Cadaster, Land use, and Land Management",
+      "chapter_code": "AGeE04",
+      "subtopic_number": "4.5",
+      "subtopic_title": "Land use and land valuation",
+      "official_code": "AGeE0405",
+      "official_pdf_excerpt": "(AGeE0405) 4.6 Land related Policies, Acts, Rules and Regulation: Land Act; National Land Use Policy; National Land Policy; Land Use Act and Regulations; Land (Survey and Measurement) Act, Rules.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Cadaster, Land use, and Land Management",
+      "chapter_code": "AGeE04",
+      "subtopic_number": "4.6",
+      "subtopic_title": "Land related Policies, Acts, Rules and Regulation",
+      "official_code": "AGeE0406",
+      "official_pdf_excerpt": "Land Policy; Land Use Act and Regulations; Land (Survey and Measurement) Act, Rules. (AGeE0406) 5. Global Navigation Satellite System (GNSS) (AGeE05) 5.1 Fundamentals and principles of GNSS: GNSS Observable (carrier phase, code pseudo ranges and doppler frequency), antenna and receiver characteristics.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Global Navigation Satellite System (GNSS)",
+      "chapter_code": "AGeE05",
+      "subtopic_number": "5.1",
+      "subtopic_title": "Fundamentals and principles of GNSS",
+      "official_code": "AGeE0501",
+      "official_pdf_excerpt": "doppler frequency), antenna and receiver characteristics. (AGeE0501) 3 5.2 Mathematical models: Coordinate Reference System for GNSS; Point positioning ; Relative Positioning; mathematical model for GNSS satellite orbit.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Global Navigation Satellite System (GNSS)",
+      "chapter_code": "AGeE05",
+      "subtopic_number": "5.2",
+      "subtopic_title": "Mathematical models",
+      "official_code": "AGeE0502",
+      "official_pdf_excerpt": "Positioning; mathematical model for GNSS satellite orbit. (AGeE0502) 5.3 GNSS signals and processing: Fundamentals of GNSS signals, Linear Carrier Phase Combinations (Single Differencing, Double Differencing, Triple Differencing, Carrier Smoothing of the Code), System Biases and Error (Multipath, Timing and Orbital Biases, Troposphere, Ionosphere).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Global Navigation Satellite System (GNSS)",
+      "chapter_code": "AGeE05",
+      "subtopic_number": "5.3",
+      "subtopic_title": "GNSS signals and processing",
+      "official_code": "AGeE0503",
+      "official_pdf_excerpt": "Biases and Error (Multipath, Timing and Orbital Biases, Troposphere, Ionosphere). (AGeE0503) 5.4 Satellite geometry and DOP: Fundamentals of satellite geometry, Survey Planning and Dilution of Precision (DOP), GNSS Survey Specifications and Quality Assurance.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Global Navigation Satellite System (GNSS)",
+      "chapter_code": "AGeE05",
+      "subtopic_number": "5.4",
+      "subtopic_title": "Satellite geometry and DOP",
+      "official_code": "AGeE0504",
+      "official_pdf_excerpt": "Precision (DOP), GNSS Survey Specifications and Quality Assurance. (AGeE0504) 5.5 Static and kinematic positioning: Fundamentals of Static and kinematic positioning , Static Positioning Performance and Applications, Rapid Static Performance and Applications, Kinematic Positioning Performance and Applications Pseudo-Kinematic (Pseudo-Static) Positioning, Semi (or Stop and Go) Kinematic Positioning, Real-time Positioning and Continuously Operating Referenc e Stations (CORS)",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Global Navigation Satellite System (GNSS)",
+      "chapter_code": "AGeE05",
+      "subtopic_number": "5.5",
+      "subtopic_title": "Static and kinematic positioning",
+      "official_code": "AGeE0505",
+      "official_pdf_excerpt": "(CORS) (AGeE0505) 5.6 Positioning by inertial navigation system (INS) : Fundamentals of INS, Mathematical Model, Kalman Filtering.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Global Navigation Satellite System (GNSS)",
+      "chapter_code": "AGeE05",
+      "subtopic_number": "5.6",
+      "subtopic_title": "Positioning by inertial navigation system (INS)",
+      "official_code": "AGeE0506",
+      "official_pdf_excerpt": "Kalman Filtering. (AGeE0506) 6. Cartography and Geo-Visualization (AGeE06) 6.1 Fundamentals of cartography and visualization: Basic definitions and development, Classification of maps, Types of Maps, Map Scale, Enlargement and Reduction of Map, Uses of Map.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Cartography and Geo-Visualization",
+      "chapter_code": "AGeE06",
+      "subtopic_number": "6.1",
+      "subtopic_title": "Fundamentals of cartography and visualization",
+      "official_code": "AGeE0601",
+      "official_pdf_excerpt": "of maps, Types of Maps, Map Scale, Enlargement and Reduction of Map, Uses of Map. (AGeE0601) 6.2 Map projection and map sheet numbering: Introduction, Classification of Map Projection, Map distortion and Scale F actor, Choice of Map Projection (National & International Practices ), Map sheet numbering (National & International Practices) , Map Sheet Numbering for Topographic Base Maps in Nepal.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Cartography and Geo-Visualization",
+      "chapter_code": "AGeE06",
+      "subtopic_number": "6.2",
+      "subtopic_title": "Map projection and map sheet numbering",
+      "official_code": "AGeE0602",
+      "official_pdf_excerpt": "Nepal. (AGeE0602) 6.3 Cartographic visualization: Principles and Objectives of map design; Map Symbols; Visual Hierarchy; Measurement Scales; Graphic Visual V ariables and their association; Thematic map presentation.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Cartography and Geo-Visualization",
+      "chapter_code": "AGeE06",
+      "subtopic_number": "6.3",
+      "subtopic_title": "Cartographic visualization",
+      "official_code": "AGeE0603",
+      "official_pdf_excerpt": "presentation. (AGeE0603) 6.4 Generalization, typography and color theory: Generalization definition, types and guidelines; Typographic grammar; General and Specific typographic guidelines, Toponymy, Color Theory, Color Guidelines, Color Models.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Cartography and Geo-Visualization",
+      "chapter_code": "AGeE06",
+      "subtopic_number": "6.4",
+      "subtopic_title": "Generalization, typography and color theory",
+      "official_code": "AGeE0604",
+      "official_pdf_excerpt": "Guidelines, Color Models. (AGeE0604) 6.5 Digital cartography and web cartography: Introduction to digital cartography, Raster and Vector Data Model, Steps of Digital Method of Map Making, Conventional and Digital Cartography, Di gital Landscape Model (DLM) and Digital Cartographic Model (DCM), Classification; Client Server architecture, OGC Standards, Dynamic maps and Dynamic Visual Variables.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Cartography and Geo-Visualization",
+      "chapter_code": "AGeE06",
+      "subtopic_number": "6.5",
+      "subtopic_title": "Digital cartography and web cartography",
+      "official_code": "AGeE0605",
+      "official_pdf_excerpt": "architecture, OGC Standards, Dynamic maps and Dynamic Visual Variables. (AGeE0605) 6.6 Map element, and reproduction techniques: Data Classification Techniques ; Map layout prerequisites and elements; layout balance, Introduction to map reproduction, Contact Photography, Concept of thickening and thinning , Plate Making Process (positive, negative and digital plate making system), Map Printing (Flat Bed Printing, Rotary offset printing and digital printing).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Cartography and Geo-Visualization",
+      "chapter_code": "AGeE06",
+      "subtopic_number": "6.6",
+      "subtopic_title": "Map element, and reproduction techniques",
+      "official_code": "AGeE0606",
+      "official_pdf_excerpt": "system), Map Printing (Flat Bed Printing, Rotary offset printing and digital printing). (AGeE0606) 7. Spatial Data Management System and Spatial Data Infrastructure (AGeE07) 7.1 Fundamentals of SDBMS: Terminologies; components and functions; Database Access Language.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Spatial Data Management System and Spatial Data Infrastructure",
+      "chapter_code": "AGeE07",
+      "subtopic_number": "7.1",
+      "subtopic_title": "Fundamentals of SDBMS",
+      "official_code": "AGeE0701",
+      "official_pdf_excerpt": "(AGeE0701) 7.2 Spatial data infrastructure: principle and components; standards; metadata; data accessibility; data interoperability.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Spatial Data Management System and Spatial Data Infrastructure",
+      "chapter_code": "AGeE07",
+      "subtopic_number": "7.2",
+      "subtopic_title": "Spatial data infrastructure",
+      "official_code": "AGeE0702",
+      "official_pdf_excerpt": "interoperability. (AGeE0702) 7.3 Data model: Components; types (Relational, Network, Hierarchical, Entity Relationship, UML).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Spatial Data Management System and Spatial Data Infrastructure",
+      "chapter_code": "AGeE07",
+      "subtopic_number": "7.3",
+      "subtopic_title": "Data model",
+      "official_code": "AGeE0703",
+      "official_pdf_excerpt": "(AGeE0703) 4 7.4 Structured query language: SQL Overview; RDBMS; Constraints and Keys; SQL Syntax; Data Types.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Spatial Data Management System and Spatial Data Infrastructure",
+      "chapter_code": "AGeE07",
+      "subtopic_number": "7.4",
+      "subtopic_title": "Structured query language",
+      "official_code": "AGeE0704",
+      "official_pdf_excerpt": "Types. (AGeE0704) 7.5 Spatial database technology: OODBMS and ORDBMS; Spatial Data Types and Models; Operation on spatial data; Spatial Joining an d indexing; Spatial Data Mining; Spatial Query Language; OGIS Standards; Basics of PostGIS and PostgreSQL; Spatial storage and access.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Spatial Data Management System and Spatial Data Infrastructure",
+      "chapter_code": "AGeE07",
+      "subtopic_number": "7.5",
+      "subtopic_title": "Spatial database technology",
+      "official_code": "AGeE0705",
+      "official_pdf_excerpt": "Standards; Basics of PostGIS and PostgreSQL; Spatial storage and access. (AGeE0705) 7.6 NSDI : Organizational structure; Policy; Metadata; Clearing house; Client server architecture and application.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Spatial Data Management System and Spatial Data Infrastructure",
+      "chapter_code": "AGeE07",
+      "subtopic_number": "7.6",
+      "subtopic_title": "NSDI",
+      "official_code": "AGeE0706",
+      "official_pdf_excerpt": "application. (AGeE0706) 8. Geographic Information System (AGeE08) 8.1 Fundamentals of GIS : Components; Historical development; Georeferencing, data formats; data quality, topology and spatial relationship.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Geographic Information System",
+      "chapter_code": "AGeE08",
+      "subtopic_number": "8.1",
+      "subtopic_title": "Fundamentals of GIS",
+      "official_code": "AGeE0801",
+      "official_pdf_excerpt": "quality, topology and spatial relationship. (AGeE0801) 8.2 Data source and spatial data model: Data Source, Metadata and Standards; Vector and Raster data model; Field based and Object based model; TIN and Grid.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Geographic Information System",
+      "chapter_code": "AGeE08",
+      "subtopic_number": "8.2",
+      "subtopic_title": "Data source and spatial data model",
+      "official_code": "AGeE0802",
+      "official_pdf_excerpt": "model; Field based and Object based model; TIN and Grid. (AGeE0802) 8.3 Geometric transformation and geospatial analysis: Database Query; Overlay Analysis; Network Analysis; Geospatial Measurement; Geovisualization, Data driven techniques, Styled Layer Descriptor (SLD).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Geographic Information System",
+      "chapter_code": "AGeE08",
+      "subtopic_number": "8.3",
+      "subtopic_title": "Geometric transformation and geospatial analysis",
+      "official_code": "AGeE0803",
+      "official_pdf_excerpt": "(SLD). (AGeE0803) 8.4 Surface modeling: Surface Curvature; Surface Intersection; Hillshade; Viewshed; Watershed; Slope and Aspect, algorithm and their applications.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Geographic Information System",
+      "chapter_code": "AGeE08",
+      "subtopic_number": "8.4",
+      "subtopic_title": "Surface modeling",
+      "official_code": "AGeE0804",
+      "official_pdf_excerpt": "and Aspect, algorithm and their applications. (AGeE0804) 8.5 Spatial interpolation and application of DTM : Interpolation and Resampling Methods; Spatial dependence and Semivariogram; Ordinary and Universal Kriging; point based m oving average model; DSM; DEM; Breaklines.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Geographic Information System",
+      "chapter_code": "AGeE08",
+      "subtopic_number": "8.5",
+      "subtopic_title": "Spatial interpolation and application of DTM",
+      "official_code": "AGeE0805",
+      "official_pdf_excerpt": "DSM; DEM; Breaklines. (AGeE0805) 8.6 Open GIS: Open - source GIS Software, GeoServer; Web Map Service (WMS); Web Feature Service (WFS), Web Coverage Service (WCS); Data Visualization and application.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Geographic Information System",
+      "chapter_code": "AGeE08",
+      "subtopic_number": "8.6",
+      "subtopic_title": "Open GIS",
+      "official_code": "AGeE0806",
+      "official_pdf_excerpt": "(WFS), Web Coverage Service (WCS); Data Visualization and application. (AGeE0806) 9. Engineering Survey (AGeE09) 9.1. Introduction: Preliminary, feasibility, construction; objectives; scope; methodology; horizontal and vertical controls.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "Engineering Survey",
+      "chapter_code": "AGeE09",
+      "subtopic_number": "9.1",
+      "subtopic_title": "Introduction",
+      "official_code": "AGeE0901",
+      "official_pdf_excerpt": "vertical controls. (AGeE0901) 9.2 Hydrographic, hydropower and Irrigation survey : Introduction; objectives; scope; methodology; depth measurement equipment and working principle, discharge measurement; river profile and cross - section; Bridge survey; Gauge station, Project co mponents (Reservoir, Dam/weir, Intake, conveyance system, penstock, powerhouse, tailrace.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "Engineering Survey",
+      "chapter_code": "AGeE09",
+      "subtopic_number": "9.2",
+      "subtopic_title": "Hydrographic, hydropower and Irrigation survey",
+      "official_code": "AGeE0902",
+      "official_pdf_excerpt": "system, penstock, powerhouse, tailrace. (AGeE0902) 9.3 Underground surveying : Introduction; objectives; scope; methodology; underground survey equipment’s; terminologies; connecting surface and underground survey; tunnel survey; tunnel convergence monitoring and instrumentation general introduct ion; Geophysical survey: Electrical Resistivity Tomography survey general introduction.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "Engineering Survey",
+      "chapter_code": "AGeE09",
+      "subtopic_number": "9.3",
+      "subtopic_title": "Underground surveying",
+      "official_code": "AGeE0903",
+      "official_pdf_excerpt": "Resistivity Tomography survey general introduction. (AGeE0903) 9.4 Route surveying : Introduction; objectives; scope; methodology for surveying transmission line, sewer, pipeline, road, railway, cable car; curves (Types; elements; setting out of simple circular curve and vertical curves; transition curves and applications; super elevation).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "Engineering Survey",
+      "chapter_code": "AGeE09",
+      "subtopic_number": "9.4",
+      "subtopic_title": "Route surveying",
+      "official_code": "AGeE0904",
+      "official_pdf_excerpt": "vertical curves; transition curves and applications; super elevation). (AGeE0904) 9.5. Basic civil engineering : General Introduction to civil engineering structures (Building, Bridge s, Dam, Weir, Tunnel, Road); Stakeout (Introduction and Survey Technique).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "Engineering Survey",
+      "chapter_code": "AGeE09",
+      "subtopic_number": "9.5",
+      "subtopic_title": "Basic civil engineering",
+      "official_code": "AGeE0905",
+      "official_pdf_excerpt": "Dam, Weir, Tunnel, Road); Stakeout (Introduction and Survey Technique). (AGeE0905) 9.6. Quantity survey: C onstruction materials; Estimation, Area and volume calculation, methodology, mass haul diagram and properties).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "Engineering Survey",
+      "chapter_code": "AGeE09",
+      "subtopic_number": "9.6",
+      "subtopic_title": "Quantity survey",
+      "official_code": "AGeE0906",
+      "official_pdf_excerpt": "mass haul diagram and properties). (AGeE0906) 5 10. Project Planning, Design and Implementation (AALL10) 10.1 Engineering drawings and its concepts : Fundamentals of standard drawing sheets, dimensions, scale, line diagram, orthographic projection, isometric projection/view, pictorial views, and sec tional drawing.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Project Planning, Design and Implementation",
+      "chapter_code": "AALL10",
+      "subtopic_number": "10.1",
+      "subtopic_title": "Engineering drawings and its concepts",
+      "official_code": "AALL1001",
+      "official_pdf_excerpt": "drawing. (AALL1001) 10.2 Engineering Economics: understanding of project cash flow; discount rate, interest and time value of money; basic methodologies for engineering economics analysis (Discounted Payback Period, NPV, IRR & MARR); compar ison of alternatives, depreciation system and taxation system in Nepal.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Project Planning, Design and Implementation",
+      "chapter_code": "AALL10",
+      "subtopic_number": "10.2",
+      "subtopic_title": "Engineering Economics",
+      "official_code": "AALL1002",
+      "official_pdf_excerpt": "IRR & MARR); compar ison of alternatives, depreciation system and taxation system in Nepal. (AALL1002) 10.3 Project planning and scheduling: project classifications; project life cycle phases; project planning process; project scheduling (bar chart, CPM, PERT); resources leve lling and smoothing; monitoring/evaluation/controlling.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Project Planning, Design and Implementation",
+      "chapter_code": "AALL10",
+      "subtopic_number": "10.3",
+      "subtopic_title": "Project planning and scheduling",
+      "official_code": "AALL1003",
+      "official_pdf_excerpt": "monitoring/evaluation/controlling. (AALL1003) 10.4 Project management: Information system; project risk analysis and management; project financing, tender and its process, and contract management.",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Project Planning, Design and Implementation",
+      "chapter_code": "AALL10",
+      "subtopic_number": "10.4",
+      "subtopic_title": "Project management",
+      "official_code": "AALL1004",
+      "official_pdf_excerpt": "tender and its process, and contract management. (AALL1004) 10.5 Engineering professional practice : Environment and society; professional ethics; regulatory environment; contemporary issues/problems in engineering; occupational health and safety; roles/responsibilities of Nepal Engineers Association (NEA).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Project Planning, Design and Implementation",
+      "chapter_code": "AALL10",
+      "subtopic_number": "10.5",
+      "subtopic_title": "Engineering professional practice",
+      "official_code": "AALL1005",
+      "official_pdf_excerpt": "roles/responsibilities of Nepal Engineers Association (NEA). (AALL1005) 10.6 Engineering Regulatory Body: Nepal Engineering Council (Acts & Regulations).",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Project Planning, Design and Implementation",
+      "chapter_code": "AALL10",
+      "subtopic_number": "10.6",
+      "subtopic_title": "Engineering Regulatory Body",
+      "official_code": "AALL1006",
+      "official_pdf_excerpt": "10.6 Engineering Regulatory Body: Nepal Engineering Council (Acts & Regulations). (AALL1006)",
+      "coverage_count": 0,
+      "coverage_status": "Not assessed"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "workbook": "NEC_Geomatics_Engineering_Complete_Question_Bank.xlsx",
+  "workbook_bytes": 2761051,
+  "input_excel_sha256": "3a0aa68ca15766a263a5017710e857f524233549a7e3535ac30d2b2f62dec955",
+  "input_pdf_sha256": "aae41a5734fb131e7e7fdddab2a5b5f8985c631ce1f4ddcf9258e1a1dafb804c",
+  "checks": [
+    {
+      "check": "All source worksheet rows preserved",
+      "passed": true,
+      "detail": "4414 question records / 4414 worksheet rows"
+    },
+    {
+      "check": "Malformed CSV-like records recovered",
+      "passed": true,
+      "detail": "89 recovered"
+    },
+    {
+      "check": "NEC sample first 100 retained",
+      "passed": true,
+      "detail": "100 sample items preserved"
+    },
+    {
+      "check": "All 60 syllabus subtopics extracted",
+      "passed": true,
+      "detail": "60 unique subtopics and codes"
+    },
+    {
+      "check": "Zero-based source answers converted consistently",
+      "passed": true,
+      "detail": "Every valid zero-based answer index maps to A/B/C/D without changing source keys"
+    },
+    {
+      "check": "Generated question coverage",
+      "passed": true,
+      "detail": "60 generated questions, one per subtopic"
+    },
+    {
+      "check": "Every full mock has exactly 100 unique question IDs",
+      "passed": true,
+      "detail": "3 full tests"
+    },
+    {
+      "check": "Every full mock has exactly 10 questions per chapter",
+      "passed": true,
+      "detail": "Verified for chapters 1–10 in every mock"
+    },
+    {
+      "check": "Every full mock covers all 60 subtopics",
+      "passed": true,
+      "detail": "All subtopic counts >= 1 in every mock"
+    },
+    {
+      "check": "All mock questions have an official code",
+      "passed": true,
+      "detail": "No unclassified items in mock tests"
+    },
+    {
+      "check": "Mock questions do not repeat across tests",
+      "passed": true,
+      "detail": "Question IDs are disjoint among full mocks"
+    },
+    {
+      "check": "No exact duplicate wording inside any mock",
+      "passed": true,
+      "detail": "Normalized question text is unique within each paper"
+    },
+    {
+      "check": "Distribution audit: MOCK-001",
+      "passed": true,
+      "detail": "100 total; 10/chapter; 60 subtopics; 18 numerical"
+    },
+    {
+      "check": "Distribution audit: MOCK-002",
+      "passed": true,
+      "detail": "100 total; 10/chapter; 60 subtopics; 20 numerical"
+    },
+    {
+      "check": "Distribution audit: MOCK-003",
+      "passed": true,
+      "detail": "100 total; 10/chapter; 60 subtopics; 20 numerical"
+    },
+    {
+      "check": "Numerical checks recorded",
+      "passed": true,
+      "detail": "88 recalculated, 0 mismatches"
+    },
+    {
+      "check": "Workbook opens and required sheets exist",
+      "passed": true,
+      "detail": "16 sheets; expected 16"
+    },
+    {
+      "check": "Excel source archive contains every original record",
+      "passed": true,
+      "detail": "4414 archive rows"
+    },
+    {
+      "check": "NEC sample sheet contains 100 records",
+      "passed": true,
+      "detail": "100 sample rows"
+    },
+    {
+      "check": "Distribution audit has one row per mock × chapter × subtopic",
+      "passed": true,
+      "detail": "180 audit rows"
+    },
+    {
+      "check": "Correction log is present and includes review actions",
+      "passed": true,
+      "detail": "2852 logged recovery/review/generated events"
+    },
+    {
+      "check": "Workbook practice sheets include every mapped question",
+      "passed": true,
+      "detail": "3866 practice rows; 1733 mapped collected questions"
+    }
+  ],
+  "passed": 22,
+  "failed": 0
+}

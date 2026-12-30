@@ -1,0 +1,1679 @@
+{
+  "schemaVersion": 1,
+  "sourceBasis": "Official syllabus hierarchy; formula references are listed per record. Formula records are seed coverage, not a claim of exhaustive formula inventory.",
+  "formulas": [
+    {
+      "id": "F-SLOPE-HORIZONTAL",
+      "title": "Horizontal distance from slope distance",
+      "chapter": 1,
+      "subtopic": "1.2",
+      "formula": "D=S\\cos\\theta",
+      "vars": "D: horizontal distance (m); S: slope distance (m); θ: inclination from horizontal.",
+      "use": "Resolve a slope distance when the vertical angle is measured from the horizontal.",
+      "example": "S=100 m, θ=30°: D=100 cos 30°=86.60 m.",
+      "caution": "If θ is measured from vertical, D=S sin θ. Confirm angle convention and calculator mode.",
+      "assumptions": "Straight line and angle measured from horizontal.",
+      "application": "Distance reduction in tacheometry and total-station work.",
+      "derivation": "Right-triangle projection of the slope line onto the horizontal axis.",
+      "limitations": "",
+      "related": "Vertical component from slope distance",
+      "keywords": [
+        "slope distance",
+        "horizontal distance",
+        "vertical angle"
+      ],
+      "references": [
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-HEIGHT-DIFF",
+      "title": "Vertical component of a slope line",
+      "chapter": 1,
+      "subtopic": "1.4",
+      "formula": "\\Delta h=S\\sin\\theta",
+      "vars": "Δh: vertical component (m); S: slope distance (m); θ: vertical angle from horizontal.",
+      "use": "Resolve an inclined line into its vertical component.",
+      "example": "S=100 m, θ=30°: Δh=100 sin 30°=50.00 m.",
+      "caution": "Apply instrument and target heights when computing point elevations.",
+      "assumptions": "Angle is positive upward from horizontal.",
+      "application": "Trigonometric heighting.",
+      "derivation": "Vertical projection of a right triangle.",
+      "limitations": "",
+      "related": "Horizontal distance from slope distance",
+      "keywords": [
+        "height difference",
+        "slope distance",
+        "vertical angle"
+      ],
+      "references": [
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-LEVELLING",
+      "title": "Height of instrument method",
+      "chapter": 1,
+      "subtopic": "1.4",
+      "formula": "\\mathrm{HI}=\\mathrm{RL}_{\\mathrm{BM}}+\\mathrm{BS},\\qquad \\mathrm{RL}_{P}=\\mathrm{HI}-\\mathrm{FS}",
+      "vars": "HI: instrument height; RL: reduced level; BS: backsight; FS: foresight (all lengths in same unit).",
+      "use": "Compute point elevations from a known benchmark.",
+      "example": "RL(BM)=100.000 m, BS=1.250 m, FS=2.100 m → HI=101.250 m, RL(P)=99.150 m.",
+      "caution": "Check ΣBS−ΣFS=last RL−first RL for a complete run.",
+      "assumptions": "Staff readings are positive magnitudes; use the stated setup convention.",
+      "application": "Differential levelling reductions.",
+      "derivation": "HI is the line-of-sight elevation; subtract a foresight to recover the point elevation.",
+      "limitations": "",
+      "related": "Levelling arithmetic check",
+      "keywords": [
+        "reduced level",
+        "backsight",
+        "foresight",
+        "benchmark"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-LEVEL-CHECK",
+      "title": "Levelling arithmetic check",
+      "chapter": 1,
+      "subtopic": "1.4",
+      "formula": "\\sum \\mathrm{BS}-\\sum \\mathrm{FS}=\\mathrm{RL}_{\\mathrm{last}}-\\mathrm{RL}_{\\mathrm{first}}",
+      "vars": "BS: backsights; FS: foresights; RL: reduced level, in a common length unit.",
+      "use": "Check arithmetic in a levelling run.",
+      "example": "ΣBS=5.240 m and ΣFS=6.810 m → net change=−1.570 m.",
+      "caution": "This checks arithmetic, not field blunders or closure against an independent benchmark.",
+      "assumptions": "Use the complete run including turning-point readings exactly once in each role.",
+      "application": "Field-book and computation quality control.",
+      "derivation": "",
+      "limitations": "",
+      "related": "height of instrument method",
+      "keywords": [
+        "levelling check",
+        "backsight",
+        "foresight",
+        "misclosure"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-COORD-INCREMENTS",
+      "title": "Traverse coordinate increments",
+      "chapter": 1,
+      "subtopic": "1.3",
+      "formula": "\\Delta E=s\\sin A,\\qquad \\Delta N=s\\cos A",
+      "vars": "s: horizontal line length; A: azimuth clockwise from north; ΔE and ΔN: easting/northing increments.",
+      "use": "Compute coordinate increments from a distance and azimuth.",
+      "example": "s=100 m, A=30° → ΔE=50.00 m, ΔN=86.60 m.",
+      "caution": "If the direction convention is a bearing from a different axis, the equations and signs change.",
+      "assumptions": "Planar coordinates; azimuth clockwise from grid north.",
+      "application": "Traverse coordinate computation.",
+      "derivation": "Resolve the vector onto east and north axes.",
+      "limitations": "",
+      "related": "Traverse closure",
+      "keywords": [
+        "traverse",
+        "azimuth",
+        "latitude",
+        "departure",
+        "coordinate increment"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-TRAVERSE-CLOSURE",
+      "title": "Closed traverse coordinate misclosure",
+      "chapter": 1,
+      "subtopic": "1.3",
+      "formula": "f_E=\\sum_i\\Delta E_i,\\quad f_N=\\sum_i\\Delta N_i,\\quad f=\\sqrt{f_E^2+f_N^2}",
+      "vars": "fE,fN: easting/northing misclosure; f: linear misclosure; increments in metres.",
+      "use": "Quantify positional closure before adjustment.",
+      "example": "fE=0.03 m, fN=0.04 m → f=0.05 m.",
+      "caution": "Closure does not itself establish accuracy; compare with project tolerance and control quality.",
+      "assumptions": "Closed traverse with consistent coordinate axes.",
+      "application": "Traverse quality control.",
+      "derivation": "Sum coordinate increments around the loop; combine orthogonal component errors by Pythagoras.",
+      "limitations": "",
+      "related": "Bowditch adjustment",
+      "keywords": [
+        "traverse misclosure",
+        "closure error",
+        "coordinate closure"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-BOWDITCH",
+      "title": "Bowditch (compass-rule) corrections",
+      "chapter": 1,
+      "subtopic": "1.6",
+      "formula": "c_{E_i}=-f_E\\frac{s_i}{\\sum s_i},\\qquad c_{N_i}=-f_N\\frac{s_i}{\\sum s_i}",
+      "vars": "cEᵢ,cNᵢ: corrections to side increments; fE,fN: total misclosure; sᵢ: side length.",
+      "use": "Distribute a small traverse misclosure in proportion to side lengths when distance and angle precision are comparable.",
+      "example": "For fE=0.04 m, Σs=400 m, sᵢ=100 m: cEᵢ=−0.010 m.",
+      "caution": "Use only when the adjustment assumptions are appropriate; least squares is preferred where observations and weights are available.",
+      "assumptions": "Closed traverse; correction assigned opposite sign to misclosure; weights approximated by length.",
+      "application": "Preliminary adjustment of a traverse.",
+      "derivation": "",
+      "limitations": "",
+      "related": "traverse coordinate misclosure",
+      "keywords": [
+        "Bowditch",
+        "compass rule",
+        "traverse adjustment",
+        "least squares"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-ERROR-PROPAGATION",
+      "title": "Variance propagation for independent quantities",
+      "chapter": 1,
+      "subtopic": "1.6",
+      "formula": "\\sigma_y^2\\approx\\sum_i\\left(\\frac{\\partial f}{\\partial x_i}\\right)^2\\sigma_{x_i}^2",
+      "vars": "y=f(x); σxᵢ: standard uncertainty of input xᵢ; derivatives evaluated at the estimate.",
+      "use": "Propagate small independent input uncertainties through a differentiable model.",
+      "example": "For y=x₁+x₂ with independent σ₁=3 mm, σ₂=4 mm: σy=√(3²+4²)=5 mm.",
+      "caution": "Correlated inputs require covariance terms; this first-order approximation assumes small errors.",
+      "assumptions": "First-order linearization; independent inputs in this simplified form.",
+      "application": "Survey adjustment and uncertainty reporting.",
+      "derivation": "Linearize f around the input estimates and combine variances.",
+      "limitations": "",
+      "related": "least squares adjustment",
+      "keywords": [
+        "uncertainty",
+        "variance",
+        "propagation",
+        "least squares",
+        "covariance"
+      ],
+      "references": [
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-ANGLE-CONVERSION",
+      "title": "Degree to radian conversion",
+      "chapter": 1,
+      "subtopic": "1.1",
+      "formula": "\\theta_{rad}=\\theta_{deg}\\frac{\\pi}{180^\\circ}",
+      "vars": "θdeg: angle in degrees; θrad: angle in radians.",
+      "use": "Convert angular values before using equations defined in radians.",
+      "example": "45°×π/180=π/4 rad.",
+      "caution": "Do not mix degrees and radians in trigonometric or arc-length calculations.",
+      "assumptions": "Angles use the same full-turn convention.",
+      "application": "Angular surveying and numerical formula substitution.",
+      "derivation": "",
+      "limitations": "",
+      "related": "",
+      "keywords": [
+        "angle conversion",
+        "degrees",
+        "radians",
+        "units"
+      ],
+      "references": [
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-CONTOUR-INTERPOLATION",
+      "title": "Linear interpolation of a contour crossing",
+      "chapter": 1,
+      "subtopic": "1.5",
+      "formula": "z(x)=z_1+\\frac{x-x_1}{x_2-x_1}(z_2-z_1)",
+      "vars": "x: horizontal position along the segment; z1,z2: endpoint elevations; x1,x2: endpoint positions.",
+      "use": "Estimate elevation between two points when assuming linear terrain change along the segment.",
+      "example": "Between (0 m,100 m) and (20 m,104 m), at x=5 m: z=101 m.",
+      "caution": "This is an interpolation assumption, not evidence that terrain is truly linear between samples.",
+      "assumptions": "One-dimensional linear interpolation on a selected segment.",
+      "application": "Contour interpolation and spot-height estimation.",
+      "derivation": "",
+      "limitations": "",
+      "related": "contour interval",
+      "keywords": [
+        "contour interpolation",
+        "elevation",
+        "linear interpolation",
+        "terrain"
+      ],
+      "references": [
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PHOTO-SCALE",
+      "title": "Vertical aerial photograph scale",
+      "chapter": 2,
+      "subtopic": "2.2",
+      "formula": "m=\\frac{f}{H-h},\\qquad \\text{scale}=1:m",
+      "vars": "f: focal length; H: camera height above datum; h: terrain elevation; all lengths in matching units.",
+      "use": "Estimate local scale for a near-vertical photograph.",
+      "example": "f=152 mm; H−h=1,520 m=1,520,000 mm → scale≈1:10,000.",
+      "caution": "Scale varies with terrain elevation and camera tilt; use local ground height.",
+      "assumptions": "Near-vertical image and a specified terrain point.",
+      "application": "Flight planning and image measurement.",
+      "derivation": "Image distance / ground distance ≈ focal length / camera-to-ground distance.",
+      "limitations": "",
+      "related": "ground sample distance",
+      "keywords": [
+        "photo scale",
+        "focal length",
+        "flying height",
+        "aerial photograph"
+      ],
+      "references": [
+        {
+          "title": "USGS Professional Paper 373, Aerial Photographs in Geologic Interpretation and Mapping",
+          "url": "https://pubs.usgs.gov/pp/0373/report.pdf"
+        },
+        {
+          "title": "Wolf, Dewitt & Wilkinson, Elements of Photogrammetry with Applications in GIS, McGraw-Hill",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-RELIEF-DISPLACEMENT",
+      "title": "Relief displacement in a vertical photograph",
+      "chapter": 2,
+      "subtopic": "2.2",
+      "formula": "d=\\frac{r h}{H}",
+      "vars": "d: radial image displacement; r: radial distance from principal point to image of ground foot; h: object height above datum; H: flying height above same datum.",
+      "use": "Relate radial relief displacement to object height under vertical-photo geometry.",
+      "example": "r=60 mm, h=100 m, H=1,500 m → d=4 mm.",
+      "caution": "r and d use the same image units; h and H use the same ground units. Assumes near-vertical photograph and vertical object.",
+      "assumptions": "Vertical photograph; object directly above its base; h and H share datum.",
+      "application": "Interpret relief effects and estimate object height.",
+      "derivation": "Similar triangles yield d/r=h/H.",
+      "limitations": "",
+      "related": "photo scale,parallax height",
+      "keywords": [
+        "relief displacement",
+        "radial displacement",
+        "photo height"
+      ],
+      "references": [
+        {
+          "title": "USGS Professional Paper 373, Aerial Photographs in Geologic Interpretation and Mapping",
+          "url": "https://pubs.usgs.gov/pp/0373/report.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PARALLAX-HEIGHT",
+      "title": "Height difference from absolute parallax",
+      "chapter": 2,
+      "subtopic": "2.3",
+      "formula": "\\Delta h_{BA}=\\frac{(H-h_A)\\,\\Delta p}{p_A+\\Delta p}",
+      "vars": "H: camera flying height above datum; hA: elevation of A; pA: absolute parallax at A; Δp=pB−pA; parallax units must match.",
+      "use": "Estimate B−A elevation difference from a stereo pair under the standard vertical-photo parallax relationship.",
+      "example": "H=1500 m, hA=200 m, pA=90.0 mm, Δp=1.5 mm → Δh=1950/91.5=21.31 m.",
+      "caution": "Requires appropriate stereo geometry and measured absolute parallax. If B has greater parallax, B is higher under this convention.",
+      "assumptions": "Vertical-photo standard relationship; pB=pA+Δp.",
+      "application": "Photogrammetric spot-height estimation.",
+      "derivation": "Use p=fB/(H−h); subtract the two height relations and solve for Δh.",
+      "limitations": "",
+      "related": "photo scale,relief displacement",
+      "keywords": [
+        "stereo parallax",
+        "absolute parallax",
+        "height difference",
+        "photogrammetry"
+      ],
+      "references": [
+        {
+          "title": "USGS Professional Paper 373, Aerial Photographs in Geologic Interpretation and Mapping",
+          "url": "https://pubs.usgs.gov/pp/0373/report.pdf"
+        },
+        {
+          "title": "Wolf, Dewitt & Wilkinson, Elements of Photogrammetry with Applications in GIS, McGraw-Hill",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-GSD",
+      "title": "Approximate ground sample distance",
+      "chapter": 2,
+      "subtopic": "2.6",
+      "formula": "\\mathrm{GSD}\\approx\\frac{H p}{f}",
+      "vars": "H: camera-to-ground distance; p: pixel pitch on sensor; f: focal length; lengths must use matching units.",
+      "use": "Estimate projected ground pixel size for near-nadir imaging.",
+      "example": "H=500 m, p=4 μm, f=50 mm → GSD≈0.04 m/pixel.",
+      "caution": "Terrain relief, attitude, resampling and optics affect actual ground resolution. Convert μm and mm consistently.",
+      "assumptions": "Near-nadir perspective and locally flat terrain approximation.",
+      "application": "Image acquisition planning.",
+      "derivation": "Image scale is approximately f/H, so ground pixel size is pixel pitch divided by image scale.",
+      "limitations": "",
+      "related": "photo scale",
+      "keywords": [
+        "GSD",
+        "pixel pitch",
+        "focal length",
+        "UAV imagery",
+        "resolution"
+      ],
+      "references": [
+        {
+          "title": "Wolf, Dewitt & Wilkinson, Elements of Photogrammetry with Applications in GIS, McGraw-Hill",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-NDVI",
+      "title": "Normalized difference vegetation index",
+      "chapter": 2,
+      "subtopic": "2.4",
+      "formula": "\\mathrm{NDVI}=\\frac{\\rho_{NIR}-\\rho_{Red}}{\\rho_{NIR}+\\rho_{Red}}",
+      "vars": "ρNIR and ρRed: near-infrared and red reflectance or consistently calibrated band values; index is dimensionless.",
+      "use": "Measure red/NIR contrast as a vegetation indicator.",
+      "example": "ρNIR=0.60, ρRed=0.20 → NDVI=0.50.",
+      "caution": "Use compatible bands and account for scaling, NoData and atmospheric effects; NDVI is not a direct biomass measurement.",
+      "assumptions": "Denominator nonzero; red and NIR values refer to the same pixel and compatible data.",
+      "application": "Vegetation mapping and change analysis.",
+      "derivation": "Normalize the band difference by their sum.",
+      "limitations": "",
+      "related": "",
+      "keywords": [
+        "NDVI",
+        "vegetation index",
+        "near infrared",
+        "red reflectance"
+      ],
+      "references": [
+        {
+          "title": "NASA Earth Observatory, Measuring Vegetation (NDVI & EVI)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-OVERALL-ACCURACY",
+      "title": "Classification overall accuracy",
+      "chapter": 2,
+      "subtopic": "2.5",
+      "formula": "\\mathrm{OA}=\\frac{\\sum_i n_{ii}}{N}\\times100\\%",
+      "vars": "nii: diagonal count for class i in a confusion matrix; N: total reference samples.",
+      "use": "Summarize the share of correctly classified reference samples.",
+      "example": "84 correct samples of 100 → OA=84%.",
+      "caution": "Overall accuracy can hide poor performance in rare classes; also inspect user and producer accuracy.",
+      "assumptions": "Reference labels are independent and sampling design is appropriate.",
+      "application": "Image classification assessment.",
+      "derivation": "Count correct diagonal observations and divide by all assessed observations.",
+      "limitations": "",
+      "related": "confusion matrix",
+      "keywords": [
+        "classification accuracy",
+        "confusion matrix",
+        "remote sensing"
+      ],
+      "references": [
+        {
+          "title": "UCGIS GIS&T Body of Knowledge, Thematic Accuracy Assessment",
+          "url": "https://gistbok-ltb.ucgis.org/current/concept/AM-09-104"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-ORTHOMETRIC",
+      "title": "Ellipsoidal, orthometric and geoid heights",
+      "chapter": 3,
+      "subtopic": "3.1",
+      "formula": "h=H+N",
+      "vars": "h: ellipsoidal height; H: orthometric height; N: geoid height/undulation; lengths in the same unit.",
+      "use": "Relate ellipsoidal GNSS height to orthometric height through a compatible geoid model.",
+      "example": "h=120.4 m, N=−28.1 m → H=h−N=148.5 m.",
+      "caution": "Datum, reference frame, geoid model, epoch and sign convention must be compatible.",
+      "assumptions": "Use h=H+N convention and consistent reference surfaces.",
+      "application": "Convert GNSS height to physical height.",
+      "derivation": "The signed separation between ellipsoid and geoid adds to orthometric height.",
+      "limitations": "",
+      "related": "geoid,datum",
+      "keywords": [
+        "ellipsoidal height",
+        "orthometric height",
+        "geoid undulation",
+        "vertical datum"
+      ],
+      "references": [
+        {
+          "title": "NOAA National Geodetic Survey, GEOID96 height relationship",
+          "url": "https://www.ngs.noaa.gov/GEOID/GEOID96/"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-ELLIPSOID-ECCENTRICITY",
+      "title": "Ellipsoid flattening and first eccentricity",
+      "chapter": 3,
+      "subtopic": "3.2",
+      "formula": "f=\\frac{a-b}{a},\\qquad e^2=\\frac{a^2-b^2}{a^2}=2f-f^2",
+      "vars": "a: semi-major axis; b: semi-minor axis; f and e² are dimensionless.",
+      "use": "Compute shape parameters for a reference ellipsoid.",
+      "example": "For f≈1/298.257, e²=2f−f²≈0.00669438.",
+      "caution": "Do not confuse first and second eccentricity; use parameters for the stated ellipsoid.",
+      "assumptions": "Oblate ellipsoid with a≥b.",
+      "application": "Geodetic coordinate and curvature computations.",
+      "derivation": "Definitions follow directly from the ellipse axes.",
+      "limitations": "",
+      "related": "radii of curvature",
+      "keywords": [
+        "flattening",
+        "eccentricity",
+        "ellipsoid",
+        "geodesy"
+      ],
+      "references": [
+        {
+          "title": "NOAA NGS, Application of Three Dimensional Geodesy to Adjustments of Horizontal Networks",
+          "url": "https://geodesy.noaa.gov/PUBS_LIB/ApplicationOfThreeDimensionalGeodesyToAdjustmentsOfHorizontalNetworks_TM_NOS_NGS13.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-RADIUS-PRIME",
+      "title": "Prime-vertical radius of curvature",
+      "chapter": 3,
+      "subtopic": "3.2",
+      "formula": "\\nu=\\frac{a}{\\sqrt{1-e^2\\sin^2\\varphi}}",
+      "vars": "ν: prime-vertical radius (m); a: semi-major axis (m); e: first eccentricity; φ: geodetic latitude.",
+      "use": "Calculate the normal-section curvature radius in the prime vertical.",
+      "example": "Use the selected ellipsoid’s a and e at the specified geodetic latitude.",
+      "caution": "Latitude must be geodetic; do not substitute geocentric latitude.",
+      "assumptions": "Reference ellipsoid and geodetic latitude.",
+      "application": "ECEF conversion and local curvature.",
+      "derivation": "",
+      "limitations": "",
+      "related": "meridional radius",
+      "keywords": [
+        "prime vertical radius",
+        "nu",
+        "ellipsoid",
+        "latitude"
+      ],
+      "references": [
+        {
+          "title": "NOAA NGS, Application of Three Dimensional Geodesy to Adjustments of Horizontal Networks",
+          "url": "https://geodesy.noaa.gov/PUBS_LIB/ApplicationOfThreeDimensionalGeodesyToAdjustmentsOfHorizontalNetworks_TM_NOS_NGS13.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-RADIUS-MERIDIAN",
+      "title": "Meridional radius of curvature",
+      "chapter": 3,
+      "subtopic": "3.2",
+      "formula": "M=\\frac{a(1-e^2)}{(1-e^2\\sin^2\\varphi)^{3/2}}",
+      "vars": "M: meridional radius (m); a: semi-major axis (m); e: first eccentricity; φ: geodetic latitude.",
+      "use": "Calculate curvature in the meridian plane.",
+      "example": "Substitute the stated ellipsoid parameters and latitude; result is in metres.",
+      "caution": "Keep ellipsoid parameters and latitude conventions consistent.",
+      "assumptions": "Reference ellipsoid and geodetic latitude.",
+      "application": "Geodesic and local coordinate computations.",
+      "derivation": "",
+      "limitations": "",
+      "related": "prime vertical radius",
+      "keywords": [
+        "meridian radius",
+        "curvature",
+        "ellipsoid",
+        "latitude"
+      ],
+      "references": [
+        {
+          "title": "NOAA NGS, Application of Three Dimensional Geodesy to Adjustments of Horizontal Networks",
+          "url": "https://geodesy.noaa.gov/PUBS_LIB/ApplicationOfThreeDimensionalGeodesyToAdjustmentsOfHorizontalNetworks_TM_NOS_NGS13.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-BRUNS-HEIGHT",
+      "title": "Geoid height from disturbing potential (Bruns relation)",
+      "chapter": 3,
+      "subtopic": "3.4",
+      "formula": "N\\approx\\frac{T}{\\gamma}",
+      "vars": "N: geoid undulation; T: disturbing potential; γ: normal gravity at the computation point.",
+      "use": "Relate disturbing potential to geoid height in the classical approximation.",
+      "example": "T=9.8 m²/s² and γ=9.8 m/s² gives N≈1 m.",
+      "caution": "Use compatible tide systems and a consistent normal-gravity/reference model; detailed geoid computation requires more than this relation.",
+      "assumptions": "Small height approximation and consistent geopotential conventions.",
+      "application": "Physical geodesy and geoid determination.",
+      "derivation": "Potential difference divided by normal gravity has dimensions of length.",
+      "limitations": "",
+      "related": "ellipsoidal orthometric height",
+      "keywords": [
+        "Bruns formula",
+        "geoid undulation",
+        "disturbing potential",
+        "normal gravity"
+      ],
+      "references": [
+        {
+          "title": "NOAA NGS, Geoid modeling calculations",
+          "url": "https://www.ngs.noaa.gov/research/geopotential-datums/modeling-calculations.shtml"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-FREE-AIR-CORRECTION",
+      "title": "Approximate free-air gravity correction",
+      "chapter": 3,
+      "subtopic": "3.5",
+      "formula": "\\delta g_{FA}\\approx0.3086\\,h\\;\\mathrm{mGal}",
+      "vars": "h: station height above the adopted reference level in metres; δgFA: correction magnitude in mGal.",
+      "use": "Approximate the gravity change due to elevation in routine reduction.",
+      "example": "For h=100 m, magnitude≈30.86 mGal.",
+      "caution": "The sign depends on whether correcting observed gravity upward or reducing it downward; use the convention specified by the gravity-reduction workflow.",
+      "assumptions": "First-order mean free-air gradient; local variations are neglected.",
+      "application": "Gravity anomaly reduction.",
+      "derivation": "",
+      "limitations": "",
+      "related": "gravity anomaly",
+      "keywords": [
+        "free air correction",
+        "gravity reduction",
+        "height",
+        "mGal"
+      ],
+      "references": [
+        {
+          "title": "USGS Mathematical Background for Correcting Gravity Data",
+          "url": "https://pubs.usgs.gov/of/1976/0479/report.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-SPHERICAL-LAW-COSINES",
+      "title": "Spherical triangle cosine rule",
+      "chapter": 3,
+      "subtopic": "3.6",
+      "formula": "\\cos c=\\cos a\\cos b+\\sin a\\sin b\\cos C",
+      "vars": "a,b,c: angular side lengths; C: included spherical angle; all angles in radians or consistently in degrees.",
+      "use": "Solve spherical triangle relationships used in field astronomy.",
+      "example": "For a=b=90° and C=60°, cos c=0.5, so c=60°.",
+      "caution": "This is spherical, not plane-triangle geometry; choose the correct side/angle convention.",
+      "assumptions": "Unit sphere representation; side lengths are central angles.",
+      "application": "Astronomic coordinate and time computations.",
+      "derivation": "",
+      "limitations": "",
+      "related": "angle conversion",
+      "keywords": [
+        "spherical triangle",
+        "astronomy",
+        "Napier rule",
+        "cosine rule"
+      ],
+      "references": [
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-GEODETIC-ECEF",
+      "title": "Geodetic to geocentric Cartesian coordinates",
+      "chapter": 3,
+      "subtopic": "3.3",
+      "formula": "X=(\\nu+h)\\cos\\varphi\\cos\\lambda,\\quad Y=(\\nu+h)\\cos\\varphi\\sin\\lambda,\\quad Z=[\\nu(1-e^2)+h]\\sin\\varphi",
+      "vars": "X,Y,Z: ECEF coordinates; ν: prime-vertical radius; h: ellipsoidal height; φ: geodetic latitude; λ: longitude.",
+      "use": "Transform geodetic coordinates into Earth-centred, Earth-fixed Cartesian coordinates.",
+      "example": "Compute ν from the ellipsoid, then substitute φ, λ and h; X,Y,Z inherit the length unit.",
+      "caution": "Angles in the trig functions must be interpreted consistently; use ellipsoidal height, not orthometric height directly.",
+      "assumptions": "Defined terrestrial reference frame and ellipsoid.",
+      "application": "GNSS and geodetic network computation.",
+      "derivation": "Resolve the point’s ellipsoid-normal coordinates into Cartesian axes.",
+      "limitations": "",
+      "related": "prime-vertical radius",
+      "keywords": [
+        "ECEF",
+        "geodetic coordinates",
+        "Cartesian transformation",
+        "longitude",
+        "latitude"
+      ],
+      "references": [
+        {
+          "title": "NOAA NGS, Application of Three Dimensional Geodesy to Adjustments of Horizontal Networks",
+          "url": "https://geodesy.noaa.gov/PUBS_LIB/ApplicationOfThreeDimensionalGeodesyToAdjustmentsOfHorizontalNetworks_TM_NOS_NGS13.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PARCEL-AREA",
+      "title": "Parcel area from ordered coordinates",
+      "chapter": 4,
+      "subtopic": "4.1",
+      "formula": "A=\\frac12\\left|\\sum_{i=1}^{n}(E_iN_{i+1}-E_{i+1}N_i)\\right|",
+      "vars": "Ei,Ni: ordered planar parcel vertices; A: area in squared coordinate units; close the ring.",
+      "use": "Compute parcel area from boundary coordinates in a projected plane.",
+      "example": "For vertices (0,0),(10,0),(10,5),(0,5), A=50 square units.",
+      "caution": "Use the legally applicable boundary, suitable projection and stated area convention; do not infer legal area from a rough map.",
+      "assumptions": "Simple non-self-intersecting polygon with ordered vertices in a local/projected plane.",
+      "application": "Area computation from cadastral survey coordinates.",
+      "derivation": "Sum signed cross-products of successive vertices.",
+      "limitations": "",
+      "related": "traverse coordinate increments",
+      "keywords": [
+        "parcel area",
+        "cadastre",
+        "coordinate area",
+        "shoelace"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PSEUDORANGE",
+      "title": "Code pseudorange observation model",
+      "chapter": 5,
+      "subtopic": "5.2",
+      "formula": "P=\\rho+c(\\delta t_r-\\delta t_s)+I+T+b+\\epsilon",
+      "vars": "P: measured pseudorange; ρ: geometric range; c: speed of light; clock offsets δt; I,T: ionosphere/troposphere; b: biases; ε: noise.",
+      "use": "Describe the main terms in a code-range observation.",
+      "example": "A 1 μs receiver-minus-satellite clock offset contributes about 299.8 m before estimation/correction.",
+      "caution": "Sign and bias conventions vary by model; this is a simplified observation equation.",
+      "assumptions": "Terms are expressed as range-equivalent lengths; use consistent clock sign convention.",
+      "application": "GNSS point-positioning models.",
+      "derivation": "",
+      "limitations": "",
+      "related": "carrier phase observation",
+      "keywords": [
+        "pseudorange",
+        "GNSS observation",
+        "receiver clock",
+        "satellite clock",
+        "ionosphere"
+      ],
+      "references": [
+        {
+          "title": "ESA Navipedia, GNSS Basic Observables",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables"
+        },
+        {
+          "title": "ESA Navipedia, GNSS Measurements Modelling",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Measurements_Modelling"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-CARRIER-PHASE",
+      "title": "Carrier phase observation model",
+      "chapter": 5,
+      "subtopic": "5.3",
+      "formula": "\\Phi=\\rho+c(\\delta t_r-\\delta t_s)+T-I+\\lambda N+b_\\Phi+\\epsilon_\\Phi",
+      "vars": "Φ: carrier-phase range observation; ρ: geometric range; λ: wavelength; N: integer ambiguity; other symbols as in code model.",
+      "use": "Model carrier phase in range units; signs depend on convention.",
+      "example": "For λ≈0.1903 m and ambiguity N=100, λN≈19.03 m.",
+      "caution": "Carrier phase is precise but initially ambiguous by an integer number of cycles; phase observable in cycles must be multiplied by λ.",
+      "assumptions": "Phase converted to metres; tracking is continuous and cycle slips are handled.",
+      "application": "Precise relative positioning and PPP.",
+      "derivation": "",
+      "limitations": "",
+      "related": "pseudorange observation model",
+      "keywords": [
+        "carrier phase",
+        "ambiguity",
+        "wavelength",
+        "GNSS"
+      ],
+      "references": [
+        {
+          "title": "ESA Navipedia, GNSS Basic Observables",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables"
+        },
+        {
+          "title": "ESA Navipedia, GNSS Measurements Modelling",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Measurements_Modelling"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-IONOSPHERIC-DELAY",
+      "title": "First-order ionospheric code delay",
+      "chapter": 5,
+      "subtopic": "5.3",
+      "formula": "I_{\\mathrm{code}}\\approx\\frac{40.3\\,\\mathrm{STEC}}{f^2}",
+      "vars": "Icode: delay in metres; STEC: slant total electron content in electrons/m²; f: carrier frequency in Hz; 40.3 SI coefficient.",
+      "use": "Approximate first-order group delay along a signal path.",
+      "example": "Doubling f reduces the first-order delay to one quarter for the same STEC.",
+      "caution": "STEC units must be electrons/m²; the phase advance has opposite sign. Higher-order effects are omitted.",
+      "assumptions": "First-order cold-plasma approximation.",
+      "application": "Ionospheric correction and dual-frequency combinations.",
+      "derivation": "",
+      "limitations": "",
+      "related": "pseudorange observation model",
+      "keywords": [
+        "ionosphere",
+        "TEC",
+        "GNSS frequency",
+        "signal delay"
+      ],
+      "references": [
+        {
+          "title": "ESA Navipedia, Ionospheric Delay",
+          "url": "https://gssc.esa.int/navipedia/index.php/Ionospheric_Delay"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-DOP",
+      "title": "Position uncertainty and DOP (simplified)",
+      "chapter": 5,
+      "subtopic": "5.4",
+      "formula": "\\sigma_{pos}\\approx\\mathrm{PDOP}\\,\\sigma_{UERE}",
+      "vars": "σpos: approximate 3D position uncertainty (m); PDOP: dimensionless; σUERE: equivalent range error (m).",
+      "use": "Illustrate how satellite geometry scales range uncertainty.",
+      "example": "PDOP=2, σUERE=0.5 m → approximate 3D scale=1.0 m.",
+      "caution": "This is a simplified relationship; use the covariance and full stochastic model for formal accuracy.",
+      "assumptions": "Comparable independent range errors and stated DOP definition.",
+      "application": "GNSS survey planning and quality interpretation.",
+      "derivation": "Linearized least squares covariance maps measurement uncertainty into coordinate uncertainty.",
+      "limitations": "",
+      "related": "satellite geometry",
+      "keywords": [
+        "DOP",
+        "PDOP",
+        "geometry",
+        "range error",
+        "GNSS accuracy"
+      ],
+      "references": [
+        {
+          "title": "ESA Navipedia, GNSS Measurements Modelling",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Measurements_Modelling"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-DOP-COVARIANCE",
+      "title": "GNSS dilution of precision from geometry",
+      "chapter": 5,
+      "subtopic": "5.4",
+      "formula": "Q=(G^T G)^{-1},\\quad \\mathrm{PDOP}=\\sqrt{q_{xx}+q_{yy}+q_{zz}}",
+      "vars": "G: geometry/design matrix; Q: unit-weight cofactor matrix; qxx,qyy,qzz: position diagonal terms.",
+      "use": "Compute PDOP from a linearized, unweighted geometry model.",
+      "example": "If the three position diagonal terms sum to 9, PDOP=3.",
+      "caution": "Matrix and state ordering must be defined; weighted solutions use the corresponding normal matrix.",
+      "assumptions": "Linearized model with a full-rank geometry matrix.",
+      "application": "Satellite geometry assessment.",
+      "derivation": "Least-squares covariance is proportional to the inverse normal matrix.",
+      "limitations": "",
+      "related": "simplified PDOP",
+      "keywords": [
+        "DOP",
+        "design matrix",
+        "covariance",
+        "GNSS geometry"
+      ],
+      "references": [
+        {
+          "title": "ESA Navipedia, GNSS Measurements Modelling",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Measurements_Modelling"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-BASELINE-DISTANCE",
+      "title": "ECEF baseline length",
+      "chapter": 5,
+      "subtopic": "5.5",
+      "formula": "\\rho_{AB}=\\sqrt{(X_B-X_A)^2+(Y_B-Y_A)^2+(Z_B-Z_A)^2}",
+      "vars": "XA,YA,ZA and XB,YB,ZB: ECEF coordinates in common frame and epoch; ρAB: 3D baseline length.",
+      "use": "Compute the straight 3D Cartesian distance between two stations.",
+      "example": "ΔX=3 m, ΔY=4 m, ΔZ=12 m → ρ=13 m.",
+      "caution": "This is a chord distance in ECEF, not a surface geodesic distance.",
+      "assumptions": "Coordinates in the same terrestrial frame, epoch and length unit.",
+      "application": "Baseline checks and relative positioning.",
+      "derivation": "Three-dimensional Euclidean norm of coordinate difference.",
+      "limitations": "",
+      "related": "pseudorange observation model",
+      "keywords": [
+        "GNSS baseline",
+        "ECEF",
+        "distance",
+        "relative positioning"
+      ],
+      "references": [
+        {
+          "title": "NOAA NGS, Application of Three Dimensional Geodesy to Adjustments of Horizontal Networks",
+          "url": "https://geodesy.noaa.gov/PUBS_LIB/ApplicationOfThreeDimensionalGeodesyToAdjustmentsOfHorizontalNetworks_TM_NOS_NGS13.pdf"
+        },
+        {
+          "title": "ESA Navipedia, GNSS Measurements Modelling",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Measurements_Modelling"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-CODE-RANGE",
+      "title": "Pseudorange from signal travel time",
+      "chapter": 5,
+      "subtopic": "5.1",
+      "formula": "P=c\\,\\Delta t",
+      "vars": "P: apparent code range (m); c: speed of light in vacuum (m/s); Δt: measured signal travel time (s).",
+      "use": "Convert signal travel time to apparent range before modeling clock and propagation effects.",
+      "example": "Δt=70 ms gives P≈20,985 km.",
+      "caution": "This is pseudorange, not unbiased geometric distance; receiver/satellite clocks and propagation add terms.",
+      "assumptions": "One-way propagation time observable.",
+      "application": "GNSS ranging fundamentals.",
+      "derivation": "",
+      "limitations": "",
+      "related": "pseudorange observation model",
+      "keywords": [
+        "pseudorange",
+        "travel time",
+        "code observable",
+        "speed of light"
+      ],
+      "references": [
+        {
+          "title": "ESA Navipedia, GNSS Basic Observables",
+          "url": "https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-INS-VELOCITY",
+      "title": "Velocity from integrated acceleration",
+      "chapter": 5,
+      "subtopic": "5.6",
+      "formula": "\\mathbf v(t)=\\mathbf v_0+\\int_{t_0}^{t}\\mathbf a(\\tau)\\,d\\tau",
+      "vars": "v: velocity in a defined navigation frame; a: acceleration after sensor bias, gravity and frame corrections.",
+      "use": "State the integration relationship in inertial navigation.",
+      "example": "Constant corrected acceleration 0.2 m/s² for 10 s changes velocity by 2 m/s.",
+      "caution": "Raw accelerometer specific force is not navigation-frame acceleration; gravity, attitude and biases must be handled.",
+      "assumptions": "Acceleration transformed to a consistent frame and gravity treated correctly.",
+      "application": "Inertial state propagation.",
+      "derivation": "",
+      "limitations": "",
+      "related": "GNSS positioning",
+      "keywords": [
+        "INS",
+        "inertial navigation",
+        "acceleration",
+        "velocity integration",
+        "Kalman filter"
+      ],
+      "references": [
+        {
+          "title": "Groves, P. D., Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems, Artech House",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-MAP-SCALE",
+      "title": "Representative fraction and distance",
+      "chapter": 6,
+      "subtopic": "6.1",
+      "formula": "\\mathrm{RF}=\\frac{d_m}{D_g},\\qquad D_g=\\frac{d_m}{\\mathrm{RF}}",
+      "vars": "dm: map distance; Dg: corresponding ground distance in same units; RF dimensionless.",
+      "use": "Convert map and ground distance using a representative fraction.",
+      "example": "At 1:25,000, 4 cm represents 100,000 cm = 1,000 m.",
+      "caution": "Convert units first. A larger-scale map has a larger RF denominator’s reciprocal and greater detail.",
+      "assumptions": "Map and ground distances correspond in the stated projection/scale context.",
+      "application": "Map measurement and design.",
+      "derivation": "",
+      "limitations": "",
+      "related": "projection scale factor",
+      "keywords": [
+        "map scale",
+        "representative fraction",
+        "ground distance"
+      ],
+      "references": [
+        {
+          "title": "Snyder, J. P., Map Projections—A Working Manual, USGS Professional Paper 1395",
+          "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PROJECTION-SCALE",
+      "title": "Projection point scale factor",
+      "chapter": 6,
+      "subtopic": "6.2",
+      "formula": "k=\\frac{ds_{grid}}{ds_{ellipsoid}}",
+      "vars": "k: local point scale factor; dsgrid: infinitesimal grid distance; dsellipsoid: corresponding ellipsoidal distance.",
+      "use": "Relate projected grid distance to ellipsoidal surface distance locally.",
+      "example": "If k=0.9996, a 1,000 m ellipsoidal line is approximately 999.6 m on the grid locally.",
+      "caution": "Ground distance also needs elevation and possibly direction/height reductions; k is position-dependent.",
+      "assumptions": "Differential/local distance and a stated projection.",
+      "application": "Grid-to-ground reduction and projection distortion analysis.",
+      "derivation": "",
+      "limitations": "",
+      "related": "representative fraction",
+      "keywords": [
+        "projection scale factor",
+        "grid distance",
+        "ellipsoid",
+        "grid to ground"
+      ],
+      "references": [
+        {
+          "title": "Snyder, J. P., Map Projections—A Working Manual, USGS Professional Paper 1395",
+          "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+        },
+        {
+          "title": "NOAA NGS, Application of Three Dimensional Geodesy to Adjustments of Horizontal Networks",
+          "url": "https://geodesy.noaa.gov/PUBS_LIB/ApplicationOfThreeDimensionalGeodesyToAdjustmentsOfHorizontalNetworks_TM_NOS_NGS13.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-MERCATOR-SPHERE",
+      "title": "Spherical Mercator coordinates",
+      "chapter": 6,
+      "subtopic": "6.2",
+      "formula": "x=a(\\lambda-\\lambda_0),\\qquad y=a\\ln\\tan\\left(\\frac\\pi4+\\frac\\varphi2\\right)",
+      "vars": "a: sphere radius; λ, λ0: longitude and central meridian in radians; φ: latitude in radians.",
+      "use": "Compute spherical Mercator coordinates.",
+      "example": "At λ=λ0, x=0; y increases with latitude away from the equator.",
+      "caution": "Spherical form only; not ellipsoidal Mercator. Latitude approaches infinity at the poles; projection is not equal-area.",
+      "assumptions": "Spherical Earth model and radians.",
+      "application": "Understand conformal projection coordinates and scale distortion.",
+      "derivation": "",
+      "limitations": "",
+      "related": "projection scale factor",
+      "keywords": [
+        "Mercator",
+        "projection",
+        "longitude",
+        "latitude",
+        "coordinates"
+      ],
+      "references": [
+        {
+          "title": "Snyder, J. P., Map Projections—A Working Manual, USGS Professional Paper 1395",
+          "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-WEB-MERCATOR-RESOLUTION",
+      "title": "Web-map ground resolution by zoom",
+      "chapter": 6,
+      "subtopic": "6.5",
+      "formula": "r(\\varphi,z)=\\frac{2\\pi R\\cos\\varphi}{T\\,2^z}",
+      "vars": "r: approximate ground metres per pixel; R: spherical Earth radius; φ: latitude; T: tile pixel width (commonly 256); z: zoom level.",
+      "use": "Estimate Web Mercator ground resolution for a slippy-map tile scheme.",
+      "example": "At equator, z=0, R=6,378,137 m, T=256 → about 156,543 m/pixel.",
+      "caution": "Pixel resolution decreases by cos φ away from equator; tile size and zoom convention must match the service.",
+      "assumptions": "Spherical Web Mercator tile pyramid; stated tile pixel width.",
+      "application": "Map display scale and web tile resolution.",
+      "derivation": "",
+      "limitations": "",
+      "related": "projection scale factor",
+      "keywords": [
+        "web mapping",
+        "tile zoom",
+        "ground resolution",
+        "Web Mercator",
+        "pixel"
+      ],
+      "references": [
+        {
+          "title": "OpenStreetMap Wiki, Slippy map tilenames",
+          "url": "https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-MAP-REPRODUCTION",
+      "title": "Map reproduction scale ratio",
+      "chapter": 6,
+      "subtopic": "6.6",
+      "formula": "M_2=M_1\\frac{d_1}{d_2}",
+      "vars": "M1,M2: scale denominators before/after reproduction; d1,d2: corresponding printed lengths.",
+      "use": "Find a new representative fraction after uniform enlargement or reduction.",
+      "example": "A 1:25,000 map reduced to 80% has denominator 25,000/0.8=31,250.",
+      "caution": "Assumes uniform reproduction without distortion and that M denotes the denominator of 1:M.",
+      "assumptions": "Uniform linear scaling of the entire map.",
+      "application": "Reproduction and print scale calculation.",
+      "derivation": "",
+      "limitations": "",
+      "related": "representative fraction",
+      "keywords": [
+        "map reproduction",
+        "enlargement",
+        "reduction",
+        "map scale"
+      ],
+      "references": [
+        {
+          "title": "Snyder, J. P., Map Projections—A Working Manual, USGS Professional Paper 1395",
+          "url": "https://pubs.usgs.gov/pp/1395/report.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-AREA-SHOELACE",
+      "title": "Polygon area by coordinate pairs",
+      "chapter": 8,
+      "subtopic": "8.3",
+      "formula": "A=\\frac12\\left|\\sum_{i=1}^{n}(x_i y_{i+1}-x_{i+1}y_i)\\right|",
+      "vars": "(xi,yi): ordered planar vertices; A: area in squared coordinate units.",
+      "use": "Compute area of a simple polygon from ordered coordinates.",
+      "example": "Rectangle 10 m×5 m gives A=50 m² by the coordinate sum.",
+      "caution": "Use a suitable projected plane; close the sequence by taking vertex n+1 as vertex 1.",
+      "assumptions": "Simple polygon and planar coordinates.",
+      "application": "GIS geometry measurement and area checks.",
+      "derivation": "",
+      "limitations": "",
+      "related": "Euclidean distance",
+      "keywords": [
+        "GIS polygon area",
+        "shoelace",
+        "vector geometry"
+      ],
+      "references": [
+        {
+          "title": "Bolstad, P., GIS Fundamentals: A First Text on Geographic Information Systems",
+          "url": ""
+        },
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-EUCLIDEAN-DISTANCE",
+      "title": "Planar Euclidean distance",
+      "chapter": 8,
+      "subtopic": "8.3",
+      "formula": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}",
+      "vars": "Coordinates in a common planar CRS; d in the coordinate unit.",
+      "use": "Calculate straight-line planar distance.",
+      "example": "Points (0,0) and (3,4) are 5 coordinate units apart.",
+      "caution": "Use projected coordinates with an appropriate distortion/extent; this is not a geodesic distance.",
+      "assumptions": "Cartesian plane and common units.",
+      "application": "Proximity and geometry operations.",
+      "derivation": "Pythagorean theorem.",
+      "limitations": "",
+      "related": "polygon area",
+      "keywords": [
+        "Euclidean distance",
+        "spatial analysis",
+        "planar distance"
+      ],
+      "references": [
+        {
+          "title": "Esri ArcGIS Pro, Understanding Euclidean distance analysis",
+          "url": "https://pro.arcgis.com/en/pro-app/3.3/tool-reference/spatial-analyst/understanding-euclidean-distance-analysis.htm"
+        },
+        {
+          "title": "Bolstad, P., GIS Fundamentals: A First Text on Geographic Information Systems",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-RASTER-AREA",
+      "title": "Raster cell area and nominal coverage",
+      "chapter": 8,
+      "subtopic": "8.2",
+      "formula": "A_{cell}=r_xr_y,\\qquad A_{nominal}=n_{valid}r_xr_y",
+      "vars": "rx,ry: cell dimensions; nvalid: number of valid cells; area units are squared cell units.",
+      "use": "Estimate raster area represented by valid cells on a regular grid.",
+      "example": "A 10 m×10 m grid cell is 100 m²; 250 valid cells represent 25,000 m² nominally.",
+      "caution": "For geographic grids, cell ground area varies by latitude; account for NoData and projected CRS distortion.",
+      "assumptions": "Regular grid with planar cell dimensions.",
+      "application": "Raster area summaries.",
+      "derivation": "",
+      "limitations": "",
+      "related": "spatial resolution",
+      "keywords": [
+        "raster cell area",
+        "cell size",
+        "grid",
+        "area"
+      ],
+      "references": [
+        {
+          "title": "Bolstad, P., GIS Fundamentals: A First Text on Geographic Information Systems",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-RMSE-POSITION",
+      "title": "Coordinate root mean square error",
+      "chapter": 8,
+      "subtopic": "8.3",
+      "formula": "\\mathrm{RMSE}_x=\\sqrt{\\frac1n\\sum_i\\Delta x_i^2},\\quad \\mathrm{RMSE}_y=\\sqrt{\\frac1n\\sum_i\\Delta y_i^2},\\quad \\mathrm{RMSE}_r=\\sqrt{\\mathrm{RMSE}_x^2+\\mathrm{RMSE}_y^2}",
+      "vars": "Δx,Δy: coordinate residuals against independent reference; n: checkpoints; RMSE units follow coordinates.",
+      "use": "Summarize positional residual magnitude for tested spatial data.",
+      "example": "RMSEx=0.03 m, RMSEy=0.04 m → RMSEr=0.05 m.",
+      "caution": "Use independent, representative checkpoints and report bias/distribution assumptions; do not infer a confidence level without the applicable standard.",
+      "assumptions": "Independent reference data and suitable checkpoint design.",
+      "application": "Spatial data quality assessment.",
+      "derivation": "Root mean square residuals by coordinate and radial combination.",
+      "limitations": "",
+      "related": "classification accuracy",
+      "keywords": [
+        "RMSE",
+        "positional accuracy",
+        "checkpoint",
+        "residual",
+        "GIS"
+      ],
+      "references": [
+        {
+          "title": "ASPRS Positional Accuracy Standards for Digital Geospatial Data",
+          "url": "https://www.asprs.org/a/society/committees/standards/Positional_Accuracy_Standards.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-TERRAIN-SLOPE",
+      "title": "Slope magnitude from a gridded elevation surface",
+      "chapter": 8,
+      "subtopic": "8.4",
+      "formula": "\\tan\\beta=\\sqrt{\\left(\\frac{\\partial z}{\\partial x}\\right)^2+\\left(\\frac{\\partial z}{\\partial y}\\right)^2}",
+      "vars": "z: elevation; x,y: horizontal coordinates; β: slope angle from horizontal.",
+      "use": "Estimate local terrain slope from surface derivatives.",
+      "example": "If dz/dx=0.03 and dz/dy=0.04, tan β=0.05 and β≈2.86°.",
+      "caution": "Derivative estimates depend on cell size, neighborhood, vertical/horizontal units and surface model.",
+      "assumptions": "Differentiable local surface or finite-difference approximation.",
+      "application": "Terrain analysis and engineering site assessment.",
+      "derivation": "",
+      "limitations": "",
+      "related": "raster cell area",
+      "keywords": [
+        "terrain slope",
+        "DEM",
+        "gradient",
+        "surface derivative"
+      ],
+      "references": [
+        {
+          "title": "Bolstad, P., GIS Fundamentals: A First Text on Geographic Information Systems",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-IDW",
+      "title": "Inverse-distance weighted interpolation",
+      "chapter": 8,
+      "subtopic": "8.5",
+      "formula": "\\hat z(x_0)=\\frac{\\sum_{i=1}^{n}z_i d_i^{-p}}{\\sum_{i=1}^{n}d_i^{-p}}",
+      "vars": "zi: sample value; di: distance from prediction location x0; p>0: power; z-hat: estimated value.",
+      "use": "Interpolate a value using distance-decaying weights.",
+      "example": "For equal distances the prediction is the arithmetic mean; with unequal distances, nearer samples receive greater weight.",
+      "caution": "Specify neighborhood, distance metric and power. If d=0, use the coincident sample rather than divide by zero.",
+      "assumptions": "Positive power and nonzero distances for weighted records.",
+      "application": "Surface generation from sampled elevations.",
+      "derivation": "Normalize weights wi=di^(−p) so they sum to one.",
+      "limitations": "",
+      "related": "terrain slope",
+      "keywords": [
+        "IDW",
+        "inverse distance weighting",
+        "interpolation",
+        "DTM",
+        "surface"
+      ],
+      "references": [
+        {
+          "title": "USGS, Interpolation Methods",
+          "url": "https://water.usgs.gov/nrp/gwsoftware/ModelMuse/Help/interpolation_methods.html"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-GRADIENT",
+      "title": "Longitudinal gradient",
+      "chapter": 9,
+      "subtopic": "9.4",
+      "formula": "i=\\frac{\\Delta h}{L},\\qquad i_{\\%}=100i",
+      "vars": "Δh: elevation change; L: horizontal run; both lengths in same unit.",
+      "use": "Express route slope as ratio or percent.",
+      "example": "A 2 m rise over 100 m horizontal run gives i=0.02=2%.",
+      "caution": "Use horizontal run, not sloping length, unless the specification defines a different measure.",
+      "assumptions": "Small-slope route geometry, same length units.",
+      "application": "Road, pipeline and canal grade design.",
+      "derivation": "",
+      "limitations": "",
+      "related": "vertical curve",
+      "keywords": [
+        "gradient",
+        "route survey",
+        "slope",
+        "percentage"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-CIRCULAR-CURVE-TANGENT",
+      "title": "Simple circular curve tangent length",
+      "chapter": 9,
+      "subtopic": "9.4",
+      "formula": "T=R\\tan\\left(\\frac{\\Delta}{2}\\right)",
+      "vars": "T: tangent length; R: curve radius; Δ: intersection/central deflection angle using consistent angular units.",
+      "use": "Compute tangent distance for a simple circular horizontal curve.",
+      "example": "R=300 m, Δ=40° → T=300 tan 20°≈109.19 m.",
+      "caution": "Use the standard simple circular curve geometry and ensure Δ is in the trig calculator’s expected units.",
+      "assumptions": "Simple circular curve; no transition curve included.",
+      "application": "Route setting-out computations.",
+      "derivation": "Right triangle formed by curve centre, tangent point and PI.",
+      "limitations": "",
+      "related": "curve length",
+      "keywords": [
+        "route survey",
+        "circular curve",
+        "tangent",
+        "radius",
+        "deflection angle"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-CIRCULAR-CURVE-LENGTH",
+      "title": "Simple circular curve arc length",
+      "chapter": 9,
+      "subtopic": "9.4",
+      "formula": "L=R\\Delta_{rad}=\\frac{\\pi R\\Delta_{deg}}{180^\\circ}",
+      "vars": "L: arc length; R: radius; Δ: central angle in radians or degrees as marked.",
+      "use": "Compute curve length from radius and central angle.",
+      "example": "R=300 m, Δ=40° → L=π×300×40/180≈209.44 m.",
+      "caution": "Do not substitute chord length for arc length.",
+      "assumptions": "Simple circular arc.",
+      "application": "Route chainage and curve layout.",
+      "derivation": "Arc length equals radius times central angle in radians.",
+      "limitations": "",
+      "related": "tangent length",
+      "keywords": [
+        "route survey",
+        "curve length",
+        "arc",
+        "circular curve"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-DISCHARGE-CONTINUITY",
+      "title": "Discharge from cross-section and velocity",
+      "chapter": 9,
+      "subtopic": "9.2",
+      "formula": "Q=\\sum_i A_i\\bar v_i",
+      "vars": "Q: discharge (m³/s); Ai: subsection area (m²); v̄i: mean subsection velocity (m/s).",
+      "use": "Estimate total discharge by summing subsection area–velocity products.",
+      "example": "A=2.0 m² and mean v=1.5 m/s → Q=3.0 m³/s.",
+      "caution": "Velocity and area must represent the same subsection; measurement method and flow variability matter.",
+      "assumptions": "Steady section estimate using representative subsection mean velocities.",
+      "application": "Hydropower, irrigation and hydrographic surveys.",
+      "derivation": "Continuity relation Q=A v applied across subsections.",
+      "limitations": "",
+      "related": "route survey",
+      "keywords": [
+        "hydrographic survey",
+        "discharge",
+        "velocity",
+        "cross section",
+        "flow"
+      ],
+      "references": [
+        {
+          "title": "USACE, Stream Channel Reference Sites: An Illustrated Guide to Field Technique",
+          "url": "https://www.nae.usace.army.mil/portals/74/docs/regulatory/StreamRiverContinuity/Stream_Channel_Reference_Sites_%282004%29.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-END-AREA-VOLUME",
+      "title": "Average end-area earthwork volume",
+      "chapter": 9,
+      "subtopic": "9.6",
+      "formula": "V=\\frac{L}{2}(A_1+A_2)",
+      "vars": "A1,A2: end cross-section areas (m²); L: spacing between sections (m); V: volume (m³).",
+      "use": "Estimate earthwork volume between adjacent sections using the average end-area method.",
+      "example": "A1=20 m², A2=30 m², L=10 m → V=250 m³.",
+      "caution": "This approximates the changing cross-section linearly; use more sections or prismoidal method when geometry warrants.",
+      "assumptions": "Two sections and a stated interval; cross-sections represent the interval ends.",
+      "application": "Cut-and-fill quantity estimates.",
+      "derivation": "Average the end areas and multiply by section spacing.",
+      "limitations": "",
+      "related": "route surveying",
+      "keywords": [
+        "quantity survey",
+        "earthwork",
+        "average end area",
+        "volume",
+        "cut fill"
+      ],
+      "references": [
+        {
+          "title": "USACE EM 1110-1-1005, Control and Topographic Surveying",
+          "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf"
+        },
+        {
+          "title": "Ghilani, C. D., Elementary Surveying: An Introduction to Geomatics, Pearson (surveying computations chapters)",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PRESENT-WORTH",
+      "title": "Present worth of a future amount",
+      "chapter": 10,
+      "subtopic": "10.2",
+      "formula": "P=\\frac{F}{(1+i)^n}",
+      "vars": "P: present worth; F: future amount; i: effective interest rate per period; n: number of periods.",
+      "use": "Discount a future amount to the present under compound interest.",
+      "example": "F=1,210, i=10% per year, n=2 → P=1,000.",
+      "caution": "Interest and period units must agree; this single-payment relation does not include a sequence of cash flows.",
+      "assumptions": "Constant per-period effective rate and one future amount.",
+      "application": "Compare engineering alternatives on a common time basis.",
+      "derivation": "Discount future value by the compound accumulation factor.",
+      "limitations": "",
+      "related": "project planning",
+      "keywords": [
+        "engineering economics",
+        "present worth",
+        "discounting",
+        "interest rate"
+      ],
+      "references": [
+        {
+          "title": "Sullivan, W. G., Wicks, E. M. & Koelling, C. P., Engineering Economy, Pearson",
+          "url": ""
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PERT-EXPECTED",
+      "title": "PERT expected activity duration",
+      "chapter": 10,
+      "subtopic": "10.3",
+      "formula": "t_e=\\frac{t_o+4t_m+t_p}{6}",
+      "vars": "to: optimistic duration; tm: most likely duration; tp: pessimistic duration; all time units consistent.",
+      "use": "Estimate activity duration using the conventional beta-PERT weighted mean.",
+      "example": "to=2 d, tm=5 d, tp=8 d → te=5 d.",
+      "caution": "This is a planning estimate, not a guarantee; the weighting convention should be stated.",
+      "assumptions": "Three-point duration estimate and conventional PERT weighting.",
+      "application": "Uncertain activity planning.",
+      "derivation": "Weighted mean gives four times the most likely estimate.",
+      "limitations": "",
+      "related": "PERT variance",
+      "keywords": [
+        "PERT",
+        "expected duration",
+        "project scheduling",
+        "three point estimate"
+      ],
+      "references": [
+        {
+          "title": "NASA, Scheduling Guide for Program Managers",
+          "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Scheduling%20Guide%20for%20Program%20Managers%20Oct%202001.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-PERT-VARIANCE",
+      "title": "PERT activity variance",
+      "chapter": 10,
+      "subtopic": "10.3",
+      "formula": "\\sigma_t^2=\\left(\\frac{t_p-t_o}{6}\\right)^2",
+      "vars": "to,tp: optimistic and pessimistic duration; variance is in squared time units.",
+      "use": "Approximate activity duration variance under the conventional PERT model.",
+      "example": "to=2 d, tp=8 d → σ²=1 d².",
+      "caution": "This model assumes a particular spread approximation; avoid mixing it with different three-point estimation conventions.",
+      "assumptions": "Conventional PERT range approximation.",
+      "application": "Schedule risk analysis.",
+      "derivation": "",
+      "limitations": "",
+      "related": "PERT expected activity duration",
+      "keywords": [
+        "PERT",
+        "variance",
+        "uncertainty",
+        "project duration"
+      ],
+      "references": [
+        {
+          "title": "NASA, Scheduling Guide for Program Managers",
+          "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Scheduling%20Guide%20for%20Program%20Managers%20Oct%202001.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-EVM-CPI",
+      "title": "Earned-value cost performance index",
+      "chapter": 10,
+      "subtopic": "10.4",
+      "formula": "\\mathrm{CPI}=\\frac{\\mathrm{EV}}{\\mathrm{AC}}",
+      "vars": "EV: earned value; AC: actual cost; use same currency and valuation basis.",
+      "use": "Compare budgeted value of completed work with actual cost.",
+      "example": "EV=80,000; AC=100,000 → CPI=0.80.",
+      "caution": "CPI below 1 indicates cost inefficiency under this measure; the index does not alone forecast final cost.",
+      "assumptions": "EV and AC measured at the same status date and scope baseline.",
+      "application": "Project cost monitoring.",
+      "derivation": "",
+      "limitations": "",
+      "related": "SPI",
+      "keywords": [
+        "earned value",
+        "CPI",
+        "cost performance",
+        "project control"
+      ],
+      "references": [
+        {
+          "title": "NASA, Scheduling Guide for Program Managers",
+          "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Scheduling%20Guide%20for%20Program%20Managers%20Oct%202001.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-EVM-SPI",
+      "title": "Earned-value schedule performance index",
+      "chapter": 10,
+      "subtopic": "10.4",
+      "formula": "\\mathrm{SPI}=\\frac{\\mathrm{EV}}{\\mathrm{PV}}",
+      "vars": "EV: earned value; PV: planned value; same currency/value units and status date.",
+      "use": "Compare completed-work value against planned-work value.",
+      "example": "EV=80,000; PV=100,000 → SPI=0.80.",
+      "caution": "SPI is a value-based schedule indicator and may approach 1 at project completion even when delays remain; pair with schedule analysis.",
+      "assumptions": "EV and PV use the same baseline and status date.",
+      "application": "Project schedule monitoring.",
+      "derivation": "",
+      "limitations": "",
+      "related": "CPI",
+      "keywords": [
+        "earned value",
+        "SPI",
+        "schedule performance",
+        "project control"
+      ],
+      "references": [
+        {
+          "title": "NASA, Scheduling Guide for Program Managers",
+          "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Scheduling%20Guide%20for%20Program%20Managers%20Oct%202001.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    },
+    {
+      "id": "F-CPM-SLACK",
+      "title": "Critical-path total float",
+      "chapter": 10,
+      "subtopic": "10.3",
+      "formula": "\\mathrm{TF}=\\mathrm{LS}-\\mathrm{ES}=\\mathrm{LF}-\\mathrm{EF}",
+      "vars": "ES/EF: early start/finish; LS/LF: late start/finish; all in schedule time units.",
+      "use": "Find an activity’s allowable delay without delaying the project finish under the current network.",
+      "example": "LS=12 d, ES=9 d → TF=3 d.",
+      "caution": "The result depends on network logic, calendars, constraints and the current critical path.",
+      "assumptions": "Precedence network and consistent forward/backward pass.",
+      "application": "Schedule analysis.",
+      "derivation": "Late and early dates yield the available start or finish delay.",
+      "limitations": "",
+      "related": "PERT expected activity duration",
+      "keywords": [
+        "critical path",
+        "total float",
+        "slack",
+        "project schedule"
+      ],
+      "references": [
+        {
+          "title": "NASA, Scheduling Guide for Program Managers",
+          "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Scheduling%20Guide%20for%20Program%20Managers%20Oct%202001.pdf"
+        }
+      ],
+      "reviewStatus": "Curated formula candidate; expert review pending"
+    }
+  ]
+}

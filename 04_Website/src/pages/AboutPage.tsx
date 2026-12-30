@@ -1,0 +1,15 @@
+import type { AppData } from '../types';
+import { PageHeading } from '../components/PageHeading';
+
+export function AboutPage({ data }: { data: AppData }) {
+  return <div className="content-wrap">
+    <PageHeading eyebrow="Project information" title="About this resource" description="A local-first learning and practice platform assembled from the supplied question bank and official Geomatics Engineering syllabus PDF." />
+    <div className="about-columns">
+      <section><p className="eyebrow">Scope</p><h2>Engineering study, with traceable sources.</h2><p>The syllabus structure comes from the supplied NEC Geomatics Engineering PDF. The collected records preserve their source labels and original answer keys. New items are labeled “AI-generated / syllabus-derived” and are not represented as historical NEC questions.</p><p>The examination papers use the documented working model of 100 one-mark questions, ten per chapter, and coverage of all sixty subtopics. NEC model papers support the 100 × 1 format; the chapter allocation and two-hour duration are reported/provisional and must be checked against the candidate’s current NEC session notice.</p></section>
+      <section><p className="eyebrow">Dataset summary</p><dl className="about-facts"><div><dt>Question records</dt><dd>{data.meta.questionCount.toLocaleString()}</dd></div><div><dt>Rule-mapped questions</dt><dd>{data.meta.mappedQuestionCount.toLocaleString()}</dd></div><div><dt>Unclassified for review</dt><dd>{data.meta.reviewQuestionCount.toLocaleString()}</dd></div><div><dt>Syllabus-derived additions</dt><dd>{data.meta.generatedQuestionCount}</dd></div><div><dt>Source recovery</dt><dd>89 CSV-like rows recovered</dd></div><div><dt>Storage</dt><dd>Browser LocalStorage; no account</dd></div></dl></section>
+      <section><p className="eyebrow">Review limits</p><h2>Use as preparation, not legal authority.</h2><p>Rule-based classification leaves uncertain questions in the review collection. Only recognized numerical families were independently recalculated; most original answer keys were preserved but not exhaustively verified. Some original records have incomplete option sets or questionable explanations and are visibly flagged.</p><p>Confirm current Acts, technical standards, syllabus updates, and examination rules through official NEC and government sources.</p></section>
+      <section><p className="eyebrow">References</p><ul className="reference-list"><li><a href="https://nec.gov.np/page/general-registration-exam-guidelines" target="_blank" rel="noreferrer">NEC General Registration Exam Guidelines</a></li><li><a href="https://www.nec.gov.np/notices" target="_blank" rel="noreferrer">NEC official notices</a></li><li><a href="https://nec.gov.np/uploads/Model%20Question%20Registration/1763714760394_Model%20question%20of%20Civil%20Engineerin.pdf" target="_blank" rel="noreferrer">NEC official model-question example (100 × 1)</a></li></ul></section>
+    </div>
+    <p className="disclaimer-block">This is an independent educational project and is not affiliated with, endorsed by, or operated by the Nepal Engineering Council.</p>
+  </div>;
+}

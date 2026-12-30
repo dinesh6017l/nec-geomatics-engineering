@@ -1,0 +1,10 @@
+{
+  "recordsAudited": 4474,
+  "boilerplateFieldsRemoved": 13059,
+  "internalFillerRemoved": 2681,
+  "markupOccurrencesCleaned": 264,
+  "answersFlagged": 1,
+  "recordsNeedingExplanationReview": 252,
+  "correctionRows": 283,
+  "notes": "Existing substantive explanation text was retained; this pass removes placeholder text and flags unresolved items. It does not assert expert verification of source answer keys."
+}

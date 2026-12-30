@@ -1,0 +1,9 @@
+{
+  "total_questions": 4474,
+  "structurally_invalid_questions": 21,
+  "numerical_questions_independently_recomputed": 88,
+  "numerical_mismatches_flagged": 0,
+  "generated_questions": 60,
+  "generated_items_structurally_checked": 60,
+  "limitations": "Only recognized, formula-pattern numerical question families were independently recalculated. All other collected keys were preserved and are not represented as fully verified. Generated items still warrant expert review."
+}

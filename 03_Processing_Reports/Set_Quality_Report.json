@@ -1,0 +1,8 @@
+{
+  "targetSets": 50,
+  "completedSets": 50,
+  "eligiblePool": 1670,
+  "uniqueUsedQuestions": 1479,
+  "checksPassed": true,
+  "sourceKeyCaveat": "Only 88 recognized numerical patterns were independently recalculated; most preserved source answer keys were not independently verified. These are structurally validated practice sets, not fully expert-verified examinations."
+}

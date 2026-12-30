@@ -1,0 +1,12 @@
+{
+  "practice_chunk_size": 50,
+  "full_mock_count": 3,
+  "random_seed": 20261230,
+  "allocation_weights": {
+    "breadth": 0.25,
+    "technical_depth": 0.25,
+    "numerical_importance": 0.20,
+    "nec_sample_representation": 0.15,
+    "coverage_gap": 0.15
+  }
+}

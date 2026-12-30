@@ -1,0 +1,503 @@
+{
+  "file": "NEC_Geomatics_MCQ_Syllabus.pdf",
+  "format": "PDF",
+  "pages": 110,
+  "questions_discovered": 864,
+  "structurally_valid": 862,
+  "structural_flags": 2,
+  "structural_flag_ids": [
+    "REVIEW-0192",
+    "REVIEW-0198"
+  ],
+  "source_tag_counts": {
+    "Model Q": 97,
+    "Exam topic": 124,
+    "No tag": 643
+  },
+  "exact_duplicate_pairs": [
+    {
+      "questionId": "REVIEW-0001",
+      "duplicateOf": "SRC01183"
+    },
+    {
+      "questionId": "REVIEW-0002",
+      "duplicateOf": "SRC01257"
+    },
+    {
+      "questionId": "REVIEW-0008",
+      "duplicateOf": "SRC02805"
+    },
+    {
+      "questionId": "REVIEW-0015",
+      "duplicateOf": "SRC01211"
+    },
+    {
+      "questionId": "REVIEW-0016",
+      "duplicateOf": "SRC01287"
+    },
+    {
+      "questionId": "REVIEW-0032",
+      "duplicateOf": "SRC01275"
+    },
+    {
+      "questionId": "REVIEW-0033",
+      "duplicateOf": "SRC00015"
+    },
+    {
+      "questionId": "REVIEW-0048",
+      "duplicateOf": "SRC01305"
+    },
+    {
+      "questionId": "REVIEW-0061",
+      "duplicateOf": "SRC01289"
+    },
+    {
+      "questionId": "REVIEW-0073",
+      "duplicateOf": "SRC01238"
+    },
+    {
+      "questionId": "REVIEW-0079",
+      "duplicateOf": "SRC01291"
+    },
+    {
+      "questionId": "REVIEW-0090",
+      "duplicateOf": "SRC01626"
+    },
+    {
+      "questionId": "REVIEW-0100",
+      "duplicateOf": "SRC01686"
+    },
+    {
+      "questionId": "REVIEW-0117",
+      "duplicateOf": "SRC01619"
+    },
+    {
+      "questionId": "REVIEW-0129",
+      "duplicateOf": "SRC01661"
+    },
+    {
+      "questionId": "REVIEW-0130",
+      "duplicateOf": "SRC01621"
+    },
+    {
+      "questionId": "REVIEW-0146",
+      "duplicateOf": "SRC01604"
+    },
+    {
+      "questionId": "REVIEW-0148",
+      "duplicateOf": "SRC01677"
+    },
+    {
+      "questionId": "REVIEW-0149",
+      "duplicateOf": "SRC01557"
+    },
+    {
+      "questionId": "REVIEW-0150",
+      "duplicateOf": "SRC00066"
+    },
+    {
+      "questionId": "REVIEW-0151",
+      "duplicateOf": "SRC01591"
+    },
+    {
+      "questionId": "REVIEW-0160",
+      "duplicateOf": "SRC01610"
+    },
+    {
+      "questionId": "REVIEW-0166",
+      "duplicateOf": "SRC01525"
+    },
+    {
+      "questionId": "REVIEW-0176",
+      "duplicateOf": "SRC00729"
+    },
+    {
+      "questionId": "REVIEW-0178",
+      "duplicateOf": "SRC01962"
+    },
+    {
+      "questionId": "REVIEW-0179",
+      "duplicateOf": "SRC00071"
+    },
+    {
+      "questionId": "REVIEW-0190",
+      "duplicateOf": "SRC00070"
+    },
+    {
+      "questionId": "REVIEW-0203",
+      "duplicateOf": "SRC02030"
+    },
+    {
+      "questionId": "REVIEW-0204",
+      "duplicateOf": "SRC01972"
+    },
+    {
+      "questionId": "REVIEW-0205",
+      "duplicateOf": "SRC00072"
+    },
+    {
+      "questionId": "REVIEW-0219",
+      "duplicateOf": "SRC00016"
+    },
+    {
+      "questionId": "REVIEW-0220",
+      "duplicateOf": "SRC00069"
+    },
+    {
+      "questionId": "REVIEW-0233",
+      "duplicateOf": "SRC00017"
+    },
+    {
+      "questionId": "REVIEW-0246",
+      "duplicateOf": "SRC01945"
+    },
+    {
+      "questionId": "REVIEW-0261",
+      "duplicateOf": "SRC02178"
+    },
+    {
+      "questionId": "REVIEW-0262",
+      "duplicateOf": "SRC00074"
+    },
+    {
+      "questionId": "REVIEW-0286",
+      "duplicateOf": "SRC02308"
+    },
+    {
+      "questionId": "REVIEW-0308",
+      "duplicateOf": "SRC02219"
+    },
+    {
+      "questionId": "REVIEW-0309",
+      "duplicateOf": "SRC00073"
+    },
+    {
+      "questionId": "REVIEW-0310",
+      "duplicateOf": "SRC02261"
+    },
+    {
+      "questionId": "REVIEW-0335",
+      "duplicateOf": "SRC02226"
+    },
+    {
+      "questionId": "REVIEW-0356",
+      "duplicateOf": "SRC00023"
+    },
+    {
+      "questionId": "REVIEW-0357",
+      "duplicateOf": "SRC00075"
+    },
+    {
+      "questionId": "REVIEW-0365",
+      "duplicateOf": "SRC02159"
+    },
+    {
+      "questionId": "REVIEW-0374",
+      "duplicateOf": "SRC01115"
+    },
+    {
+      "questionId": "REVIEW-0377",
+      "duplicateOf": "SRC02296"
+    },
+    {
+      "questionId": "REVIEW-0396",
+      "duplicateOf": "SRC02571"
+    },
+    {
+      "questionId": "REVIEW-0410",
+      "duplicateOf": "SRC02501"
+    },
+    {
+      "questionId": "REVIEW-0411",
+      "duplicateOf": "SRC00077"
+    },
+    {
+      "questionId": "REVIEW-0412",
+      "duplicateOf": "SRC00078"
+    },
+    {
+      "questionId": "REVIEW-0423",
+      "duplicateOf": "SRC00025"
+    },
+    {
+      "questionId": "REVIEW-0424",
+      "duplicateOf": "SRC02538"
+    },
+    {
+      "questionId": "REVIEW-0425",
+      "duplicateOf": "SRC02475"
+    },
+    {
+      "questionId": "REVIEW-0441",
+      "duplicateOf": "SRC02439"
+    },
+    {
+      "questionId": "REVIEW-0451",
+      "duplicateOf": "SRC02464"
+    },
+    {
+      "questionId": "REVIEW-0462",
+      "duplicateOf": "SRC02470"
+    },
+    {
+      "questionId": "REVIEW-0474",
+      "duplicateOf": "SRC02798"
+    },
+    {
+      "questionId": "REVIEW-0486",
+      "duplicateOf": "SRC02879"
+    },
+    {
+      "questionId": "REVIEW-0502",
+      "duplicateOf": "SRC00033"
+    },
+    {
+      "questionId": "REVIEW-0503",
+      "duplicateOf": "SRC02767"
+    },
+    {
+      "questionId": "REVIEW-0504",
+      "duplicateOf": "SRC00082"
+    },
+    {
+      "questionId": "REVIEW-0516",
+      "duplicateOf": "SRC02786"
+    },
+    {
+      "questionId": "REVIEW-0517",
+      "duplicateOf": "SRC02769"
+    },
+    {
+      "questionId": "REVIEW-0529",
+      "duplicateOf": "SRC00035"
+    },
+    {
+      "questionId": "REVIEW-0540",
+      "duplicateOf": "SRC02754"
+    },
+    {
+      "questionId": "REVIEW-0541",
+      "duplicateOf": "SRC02716"
+    },
+    {
+      "questionId": "REVIEW-0545",
+      "duplicateOf": "SRC02753"
+    },
+    {
+      "questionId": "REVIEW-0554",
+      "duplicateOf": "SRC03006"
+    },
+    {
+      "questionId": "REVIEW-0567",
+      "duplicateOf": "SRC00038"
+    },
+    {
+      "questionId": "REVIEW-0568",
+      "duplicateOf": "SRC03401"
+    },
+    {
+      "questionId": "REVIEW-0579",
+      "duplicateOf": "SRC00039"
+    },
+    {
+      "questionId": "REVIEW-0580",
+      "duplicateOf": "SRC00085"
+    },
+    {
+      "questionId": "REVIEW-0593",
+      "duplicateOf": "SRC03145"
+    },
+    {
+      "questionId": "REVIEW-0594",
+      "duplicateOf": "SRC03105"
+    },
+    {
+      "questionId": "REVIEW-0610",
+      "duplicateOf": "SRC00041"
+    },
+    {
+      "questionId": "REVIEW-0611",
+      "duplicateOf": "SRC00084"
+    },
+    {
+      "questionId": "REVIEW-0614",
+      "duplicateOf": "SRC03130"
+    },
+    {
+      "questionId": "REVIEW-0623",
+      "duplicateOf": "SRC00042"
+    },
+    {
+      "questionId": "REVIEW-0632",
+      "duplicateOf": "SRC00043"
+    },
+    {
+      "questionId": "REVIEW-0633",
+      "duplicateOf": "SRC00045"
+    },
+    {
+      "questionId": "REVIEW-0647",
+      "duplicateOf": "SRC03430"
+    },
+    {
+      "questionId": "REVIEW-0648",
+      "duplicateOf": "SRC00088"
+    },
+    {
+      "questionId": "REVIEW-0649",
+      "duplicateOf": "SRC00089"
+    },
+    {
+      "questionId": "REVIEW-0661",
+      "duplicateOf": "SRC00090"
+    },
+    {
+      "questionId": "REVIEW-0686",
+      "duplicateOf": "SRC03332"
+    },
+    {
+      "questionId": "REVIEW-0697",
+      "duplicateOf": "SRC00048"
+    },
+    {
+      "questionId": "REVIEW-0716",
+      "duplicateOf": "SRC03635"
+    },
+    {
+      "questionId": "REVIEW-0717",
+      "duplicateOf": "SRC03684"
+    },
+    {
+      "questionId": "REVIEW-0718",
+      "duplicateOf": "SRC03701"
+    },
+    {
+      "questionId": "REVIEW-0719",
+      "duplicateOf": "SRC03575"
+    },
+    {
+      "questionId": "REVIEW-0735",
+      "duplicateOf": "SRC03734"
+    },
+    {
+      "questionId": "REVIEW-0736",
+      "duplicateOf": "SRC00094"
+    },
+    {
+      "questionId": "REVIEW-0747",
+      "duplicateOf": "SRC00052"
+    },
+    {
+      "questionId": "REVIEW-0761",
+      "duplicateOf": "SRC00053"
+    },
+    {
+      "questionId": "REVIEW-0762",
+      "duplicateOf": "SRC00599"
+    },
+    {
+      "questionId": "REVIEW-0774",
+      "duplicateOf": "SRC00091"
+    },
+    {
+      "questionId": "REVIEW-0775",
+      "duplicateOf": "SRC00093"
+    },
+    {
+      "questionId": "REVIEW-0777",
+      "duplicateOf": "SRC03593"
+    },
+    {
+      "questionId": "REVIEW-0786",
+      "duplicateOf": "SRC00055"
+    },
+    {
+      "questionId": "REVIEW-0787",
+      "duplicateOf": "SRC04012"
+    },
+    {
+      "questionId": "REVIEW-0792",
+      "duplicateOf": "SRC04004"
+    },
+    {
+      "questionId": "REVIEW-0797",
+      "duplicateOf": "SRC00056"
+    },
+    {
+      "questionId": "REVIEW-0811",
+      "duplicateOf": "SRC00057"
+    },
+    {
+      "questionId": "REVIEW-0825",
+      "duplicateOf": "SRC00058"
+    },
+    {
+      "questionId": "REVIEW-0837",
+      "duplicateOf": "SRC00059"
+    },
+    {
+      "questionId": "REVIEW-0838",
+      "duplicateOf": "SRC04011"
+    },
+    {
+      "questionId": "REVIEW-0839",
+      "duplicateOf": "SRC04047"
+    },
+    {
+      "questionId": "REVIEW-0849",
+      "duplicateOf": "SRC00060"
+    },
+    {
+      "questionId": "REVIEW-0850",
+      "duplicateOf": "SRC00096"
+    }
+  ],
+  "near_duplicate_pairs": [
+    {
+      "questionId": "REVIEW-0046",
+      "candidate": "SRC01263",
+      "similarity": 0.9219
+    },
+    {
+      "questionId": "REVIEW-0163",
+      "candidate": "SRC01612",
+      "similarity": 0.9574
+    },
+    {
+      "questionId": "REVIEW-0192",
+      "candidate": "SRC01974",
+      "similarity": 0.9455
+    },
+    {
+      "questionId": "REVIEW-0210",
+      "candidate": "SRC01998",
+      "similarity": 0.9375
+    },
+    {
+      "questionId": "REVIEW-0301",
+      "candidate": "SRC02198",
+      "similarity": 0.9487
+    },
+    {
+      "questionId": "REVIEW-0855",
+      "candidate": "SRC04017",
+      "similarity": 0.9455
+    }
+  ],
+  "near_duplicate_pairs_within_review": [],
+  "chapter_counts": {
+    "1": 89,
+    "2": 88,
+    "3": 83,
+    "4": 135,
+    "5": 78,
+    "6": 80,
+    "7": 78,
+    "8": 76,
+    "9": 78,
+    "10": 79
+  },
+  "subtopic_mapped": 864,
+  "answer_keys_independently_verified": 0,
+  "acceptance_status": "Parsed into a separate review collection; not admitted to verified master bank or new mock tests because keys and near-duplicates have not all been independently adjudicated."
+}
