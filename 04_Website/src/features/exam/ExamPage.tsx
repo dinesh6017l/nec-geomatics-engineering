@@ -100,7 +100,7 @@ export function ExamPage({ data }: { data: AppData }) {
   return <div className="exam-screen">
     <header className="exam-topbar">
       <Link to="/mocks" className="exam-wordmark" title="Pause and return to mocks">AGeE <span>·</span> {mock.name}</Link>
-      <div className={`exam-timer ${remaining < 300 ? 'timer-low' : ''}`} aria-live="polite"><Clock3 size={17} /><span>{formatDuration(remaining)}</span><small>{data.examConfig.durationProvisional ? 'provisional duration' : 'remaining'}</small></div>
+      <div className={`exam-timer ${remaining < 300 ? 'timer-low' : ''}`} aria-live="polite"><Clock3 size={17} /><span>{formatDuration(remaining)}</span><small>remaining</small></div>
       <button className="button button-dark submit-top" type="button" onClick={confirmSubmit}>Submit examination</button>
     </header>
     <div className="exam-meta-bar"><span>{answeredCount} answered</span><span>{questions.length - answeredCount} unanswered</span><span>{reviewCount} for review</span><span>Saved locally on this device</span></div>
@@ -137,6 +137,6 @@ export function ExamPage({ data }: { data: AppData }) {
       </aside>
     </div>
     {remaining < 300 && remaining > 0 && <div className="time-alert" role="status">Five minutes or less remain. Your responses continue to save automatically.</div>}
-    {data.examConfig.durationProvisional && <div className="exam-provisional-note">Duration is a provisional study setting; confirm the current NEC session notice.</div>}
+
   </div>;
 }
