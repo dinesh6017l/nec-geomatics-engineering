@@ -70,3 +70,14 @@ html{scroll-padding-top:84px}body{overflow-x:hidden}button,a,input,select,summar
 .result-review-option.review-option-selected-wrong .result-review-marker{color:#8b302a}
 .result-question.result-unanswered{border-left:2px solid #777;padding-left:14px}
 @media (max-width:680px){.result-review-option{grid-template-columns:30px minmax(0,1fr);padding:12px}.result-review-marker{grid-column:2;text-align:left;margin-top:3px}}
+/* Submitted answer review states and aligned answer codes */
+.result-review-option.review-option-correct{background:#e8f2e8;border-left-color:#526451}
+.result-review-option.review-option-selected-wrong{background:#f8e9e8;border-left-color:#a13d36}
+.result-review-option .option-letter{font-size:17px;font-weight:600}
+.answer-comparison p{display:grid;grid-template-columns:minmax(118px,140px) 40px minmax(0,1fr);column-gap:6px;align-items:start}
+.answer-choice-code{font-size:17px;font-weight:600;white-space:nowrap}
+.answer-choice-text{min-width:0;overflow-wrap:anywhere}
+.answer-comparison p .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden}
+.exam-option.exam-option-correct{background:#e8f2e8;border-color:#526451}
+.exam-option.exam-option-selected-wrong{background:#f8e9e8;border-color:#a13d36}
+@media (max-width:680px){.answer-comparison p{grid-template-columns:112px 36px minmax(0,1fr);column-gap:4px}}

@@ -70,7 +70,10 @@ export function ResultsPage({ data }: { data: AppData }) {
               </div>;
             })}
           </div>
-          <div className="answer-comparison"><p><strong>Your answer:</strong> {selected === undefined ? 'Not Answered' : selectedText === undefined ? 'Saved response unavailable' : <><span className="option-letter">{String.fromCharCode(65 + selected)}.</span> <MathText text={selectedText}/></>}</p><p><strong>Correct answer:</strong> {correctText === undefined || question.correctIndex === null ? 'Not available' : <><span className="option-letter">{String.fromCharCode(65 + question.correctIndex)}.</span> <MathText text={correctText}/></>}</p></div>
+          <div className="answer-comparison">
+            <p><strong>Your answer:</strong><span className="answer-choice-code">{selected === undefined || selectedText === undefined ? '' : `${String.fromCharCode(65 + selected)}.`}</span><span className="answer-choice-text">{selected === undefined ? 'Not Answered' : selectedText === undefined ? 'Saved response unavailable' : <MathText text={selectedText}/>}</span></p>
+            <p><strong>Correct answer:</strong><span className="answer-choice-code">{correctText === undefined || question.correctIndex === null ? '' : `${String.fromCharCode(65 + question.correctIndex)}.`}</span><span className="answer-choice-text">{correctText === undefined || question.correctIndex === null ? 'Not available' : <MathText text={correctText}/>}</span></p>
+          </div>
           <QuestionReview question={question} answerVisible={false}/>
         </article>;
       })}</div>
