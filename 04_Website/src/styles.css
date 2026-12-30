@@ -45,3 +45,14 @@ html{scroll-padding-top:84px}body{overflow-x:hidden}button,a,input,select,summar
 @media(max-width:680px){.learning-tabs a{padding:11px 10px}.learning-search{min-height:54px;padding:0 11px}.learning-search input{height:50px;font-size:16px}.learning-search kbd{display:none}.learning-filters{align-items:stretch;flex-direction:column}.learning-filters select{width:100%;min-width:0}.learning-filters>span{margin:0}.learning-results,.formula-list{grid-template-columns:1fr}.formula-card{padding:16px}.formula-expression{font-size:20px}.knowledge-chapters article>div{display:grid;grid-template-columns:1fr 1fr}.learning-result h2{font-size:20px}}
 .formula-references{display:flex;flex-direction:column;gap:5px;margin:12px 0;font-size:11px}.formula-card>small{display:block;margin:10px 0;color:#777;font-size:10px}
 .formula-copy{width:auto;padding-inline:7px;font:10px var(--mono)}
+/* MCQ answer review typography */
+.answer-notes{font-size:16px;line-height:1.6}
+.answer-notes .answer-section{min-width:0}
+.answer-section h3{font:600 18px/1.35 Arial,Helvetica,sans-serif;letter-spacing:0;text-transform:none;margin:0 0 6px}
+.answer-section p{font-size:16px;line-height:1.6;overflow-wrap:anywhere}
+.answer-section:first-child p{font-size:18px;font-weight:600;line-height:1.5}
+.answer-section p strong{font-weight:700}
+.answer-comparison p{min-width:0;font-size:16px;line-height:1.6;overflow-wrap:anywhere}
+.answer-comparison p strong{font-weight:600}
+.answer-comparison p:nth-child(2){font-size:18px;font-weight:600}
+.answer-notes .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden}
