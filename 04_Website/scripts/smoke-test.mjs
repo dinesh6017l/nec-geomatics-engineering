@@ -22,6 +22,15 @@ const errors = [];
 const questionData = JSON.parse(readFileSync(path.join(root, 'public', 'data', 'questions.json'), 'utf8'));
 const formulaData = JSON.parse(readFileSync(path.join(root, 'public', 'data', 'formulas.json'), 'utf8'));
 assert.equal(new Set(formulaData.formulas.map((formula) => formula.id)).size, formulaData.formulas.length, 'formula IDs should be unique');
+async function assertOptionReadability(locator, label) {
+  const style = await locator.first().evaluate((element) => {
+    const computed = getComputedStyle(element);
+    return { fontSize: parseFloat(computed.fontSize), fontWeight: parseInt(computed.fontWeight, 10), paddingTop: parseFloat(computed.paddingTop), paddingBottom: parseFloat(computed.paddingBottom) };
+  });
+  assert.ok(style.fontSize >= 16, `${label} text should be at least 16px (got ${style.fontSize}px)`);
+  assert.ok(style.fontWeight >= 400 && style.fontWeight <= 500, `${label} text weight should be 400�500 (got ${style.fontWeight})`);
+  assert.ok(style.paddingTop >= 14 && style.paddingBottom >= 14, `${label} vertical padding should be at least 14px`);
+}
 async function waitForServer() {
   for (let i = 0; i < 50; i += 1) {
     try { const response = await fetch('http://127.0.0.1:4179/'); if (response.ok) return; } catch { /* wait for Vite */ }
@@ -52,6 +61,10 @@ try {
   const firstExamId = await page.locator('.exam-progress-line .mono-tag').innerText();
   const firstExamQuestion = questionData.find((question) => question.id === firstExamId);
   assert.ok(firstExamQuestion && firstExamQuestion.correctIndex !== null, 'mock question should have a validated key');
+  await assertOptionReadability(page.locator('.exam-option'), 'desktop exam options');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await assertOptionReadability(page.locator('.exam-option'), 'mobile exam options');
+  await page.setViewportSize({ width: 1365, height: 900 });
   await page.locator('.exam-option').nth(firstExamQuestion.correctIndex).click();
   assert.match(await page.locator('.exam-meta-bar').innerText(), /1 answered/);
   await page.getByRole('button', { name: /Mark for review/ }).click();
@@ -72,6 +85,7 @@ try {
   await page.getByRole('heading', { name: 'Question bank' }).waitFor();
   assert.match(await page.locator('.results-toolbar').innerText(), /matching records/);
   const firstQuestion = page.locator('.question-card').first();
+  await assertOptionReadability(firstQuestion.locator('.option-list li'), 'question bank options');
   await firstQuestion.getByRole('button', { name: 'Bookmark question' }).click();
   await page.goto('http://127.0.0.1:4179/bookmarks');
   await page.getByRole('heading', { name: 'Saved questions' }).waitFor();
@@ -80,6 +94,7 @@ try {
   await page.goto('http://127.0.0.1:4179/questions?q=GNSS');
   await page.getByRole('button', { name: /Practice filtered/ }).click();
   await page.getByText('Practice session · answers reveal immediately').waitFor();
+  await assertOptionReadability(page.locator('.practice-options .exam-option'), 'practice options');
   await page.locator('.practice-options .exam-option').first().click();
   await page.reload();
   await page.getByText('Practice session · answers reveal immediately').waitFor();
