@@ -80,3 +80,11 @@ Formula records are stored in `public/data/formulas.json` and validated against 
 The website uses the locally installed KaTeX package for authored display equations and delimited inline mathematics. The parallax question `SRC01700` has an independently recalculated answer and a single aligned calculation. Inherited formula text not yet verified is listed in the workbook `Formula_Review_Queue` and omitted from student explanations. See `CONTENT_PRESENTATION_AUDIT.md` for verification scope and the NPTEL reference used for the stereo-parallax relationship.
 
 The glossary page and its local term collection have been removed. Search now indexes syllabus topics, questions, revision notes and formulas.
+
+## Completed mock-test answer review
+
+The result page reloads completed attempts from local browser storage and resolves every mock question by its stable ID against `public/data/questions.json`. It shows the full question, each source option, the saved response, the source answer key, and the existing explanation. Correct options receive a pale green indicator; an incorrect selected option receives a pale red indicator. The review filters cover all, incorrect, unanswered, correct, and marked questions. Review presentation does not change scoring or saved responses.
+
+## Interface style
+
+The interface uses a restrained academic layout with neutral surfaces, clear typography, thin separators, and responsive spacing. The mock answer review keeps that minimal presentation while using muted green and red only to distinguish answer states.

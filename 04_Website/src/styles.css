@@ -60,7 +60,7 @@ html{scroll-padding-top:84px}body{overflow-x:hidden}button,a,input,select,summar
 .answer-comparison p:first-child{font-size:18px;font-weight:500}
 /* Completed mock review answer states */
 .result-review-options{display:grid;gap:8px;margin:14px 0 16px}
-.result-review-option{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:start;column-gap:9px;min-width:0;padding:12px 14px;border:1px solid #dededb;background:#fff;color:#333;font-size:17px;line-height:1.5;overflow-wrap:anywhere}
+.result-review-option{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:start;column-gap:9px;min-width:0;padding:10px 12px;border:0;border-bottom:1px solid #e4e4e1;background:transparent;color:#333;font-size:17px;line-height:1.5;overflow-wrap:anywhere}
 .result-review-option .option-letter{grid-column:1}
 .result-review-option .option-text{grid-column:2;min-width:0;overflow-wrap:anywhere}
 .result-review-marker{grid-column:3;align-self:start;font:600 10px/1.4 var(--mono);letter-spacing:.02em;color:#666;white-space:normal;text-align:right}
